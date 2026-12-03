@@ -1,0 +1,1410 @@
+
+/* =====================================================
+   ADVOCATE JYOTHI
+   PARTY SERVICES - PREMIUM CORPORATE DESIGN
+   THEME: DARK TEAL + AQUA + GOLD + WHITE
+===================================================== */
+
+/* =========================
+   01. PAGE VARIABLES
+========================= */
+
+#root .ps-page {
+  --ps-dark: #032e39;
+  --ps-deep: #02232d;
+  --ps-teal: #007581;
+  --ps-aqua: #48bac4;
+  --ps-gold: #f5bf60;
+  --ps-white: #ffffff;
+  --ps-text: #526b73;
+  --ps-border: #dce8ea;
+
+  position: relative;
+  isolation: isolate;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 85vh;
+  margin: 0 !important;
+  padding: 45px 0 100px !important;
+
+  background:
+    radial-gradient(
+      circle at 95% 5%,
+      rgba(155, 240, 245, 0.25),
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      #032e39 0%,
+      #075763 35%,
+      #138b98 75%,
+      #48bac4 100%
+    ) !important;
+
+  color: #ffffff;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#root .ps-page,
+#root .ps-page *,
+#root .ps-page *::before,
+#root .ps-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================
+   02. FULL WIDTH ALIGNMENT
+========================= */
+
+#root :is(
+  main,
+  .container,
+  .page-container,
+  .page-content,
+  .public-content
+):has(.ps-page) {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+#root .ps-page .ps-container {
+  position: relative;
+  z-index: 2;
+  width: calc(100% - 96px) !important;
+  max-width: 1680px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+/* =========================
+   03. BACKGROUND DECORATION
+========================= */
+
+#root .ps-page .ps-orbit {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+#root .ps-page .ps-orbit-one {
+  width: 750px;
+  height: 750px;
+  top: -400px;
+  right: -180px;
+}
+
+#root .ps-page .ps-orbit-two {
+  width: 650px;
+  height: 650px;
+  bottom: -350px;
+  left: -250px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+#root .ps-page .ps-watermark {
+  position: absolute;
+  top: 35px;
+  right: 4%;
+  width: 250px;
+  height: 250px;
+  color: #ffffff;
+  opacity: 0.07;
+  pointer-events: none;
+  z-index: -1;
+}
+
+#root .ps-page .ps-watermark svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================
+   04. PAGE HEADING
+========================= */
+
+#root .ps-page .ps-heading {
+  position: relative;
+  display: block !important;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 30px !important;
+  padding: 15px 10px !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+#root .ps-page .ps-heading::before,
+#root .ps-page .ps-heading::after {
+  display: none !important;
+}
+
+#root .ps-page .ps-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #f5bf60 !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+#root .ps-page .ps-eyebrow span {
+  display: block;
+  width: 35px;
+  height: 1px;
+  background: #f5bf60;
+}
+
+#root .ps-page .ps-eyebrow svg {
+  flex-shrink: 0;
+  color: #f5bf60 !important;
+}
+
+#root .ps-page .ps-heading h1 {
+  margin: 0 0 18px !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(44px, 5vw, 76px) !important;
+  font-weight: 600 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -1.5px;
+  text-align: center !important;
+  text-transform: none !important;
+}
+
+#root .ps-page .ps-heading h1 em {
+  color: #c4f0f1 !important;
+  -webkit-text-fill-color: #c4f0f1 !important;
+  font-weight: 400;
+  font-style: italic;
+}
+
+#root .ps-page .ps-heading p {
+  max-width: 650px;
+  margin: 0 auto !important;
+  color: #e1f5f6 !important;
+  -webkit-text-fill-color: #e1f5f6 !important;
+  font-size: 15px !important;
+  line-height: 1.8 !important;
+  text-align: center !important;
+}
+
+#root .ps-page .ps-heading-divider {
+  width: 100px;
+  height: 2px;
+  margin: 22px auto 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f5bf60,
+    transparent
+  );
+}
+
+/* =========================
+   05. SEARCH TOOLBAR
+========================= */
+
+#root .ps-page .ps-toolbar {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  width: 100%;
+  margin: 0 0 20px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#root .ps-page .ps-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #ffffff !important;
+  font-size: 14px;
+}
+
+#root .ps-page .ps-count svg {
+  color: #f5bf60;
+}
+
+#root .ps-page .ps-count strong {
+  color: #f5bf60 !important;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+#root .ps-page .ps-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 340px;
+  max-width: 100%;
+  min-height: 46px;
+  padding: 10px 15px !important;
+  background: #ffffff !important;
+  color: #007581;
+  border: 1px solid #d4e7e9;
+  border-radius: 7px;
+  box-shadow: 0 4px 15px rgba(0, 30, 40, 0.08);
+}
+
+#root .ps-page .ps-search > svg {
+  flex-shrink: 0;
+}
+
+#root .ps-page .ps-search input {
+  flex: 1;
+  width: 100% !important;
+  min-width: 0;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 4px 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #032e39 !important;
+  font-size: 13px !important;
+}
+
+#root .ps-page .ps-search input::placeholder {
+  color: #789095;
+}
+
+#root .ps-page .ps-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+#root .ps-page .ps-search button {
+  display: grid;
+  place-items: center;
+  padding: 4px !important;
+  border: none !important;
+  background: transparent !important;
+  color: #007581 !important;
+  cursor: pointer;
+}
+
+#root .ps-page .ps-search:focus-within {
+  outline: 2px solid #f5bf60;
+}
+
+/* =========================
+   06. CATEGORY FILTERS
+========================= */
+
+#root .ps-page .ps-filters {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0 0 45px !important;
+  padding: 0 !important;
+}
+
+#root .ps-page .ps-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 38px;
+  padding: 10px 18px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+#root .ps-page .ps-filter:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+#root .ps-page .ps-filter.active,
+#root .ps-page .ps-filter[aria-pressed="true"] {
+  background: #f5bf60 !important;
+  color: #032e39 !important;
+  border-color: #f5bf60 !important;
+}
+
+/* =========================
+   07. DESKTOP CARD GRID
+========================= */
+
+#root .ps-page .ps-card-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  column-gap: 0 !important;
+  row-gap: 40px !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* =========================
+   08. WHITE SERVICE CARDS
+========================= */
+
+#root .ps-page .ps-card {
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 460px;
+  margin: 0 !important;
+  padding: 18px 13px !important;
+  background: #ffffff !important;
+  color: #032e39 !important;
+  border: 1px solid #dce8ea !important;
+  border-radius: 0 !important;
+  box-shadow: 0 8px 25px rgba(0, 30, 40, 0.12);
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+#root .ps-page .ps-card:nth-child(6n + 1) {
+  border-radius: 12px 0 0 12px !important;
+}
+
+#root .ps-page .ps-card:nth-child(6n),
+#root .ps-page .ps-card:last-child {
+  border-radius: 0 12px 12px 0 !important;
+}
+
+#root .ps-page .ps-card:only-child {
+  border-radius: 12px !important;
+}
+
+#root .ps-page .ps-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(0, 30, 40, 0.24);
+  z-index: 4;
+}
+
+/* =========================
+   09. FEATURED GOLD CARD
+========================= */
+
+#root .ps-page .ps-card.ps-card-featured {
+  position: relative;
+  z-index: 3;
+  transform: translateY(-15px);
+  margin-bottom: -30px !important;
+  padding-top: 20px !important;
+  padding-bottom: 28px !important;
+  border-top: 5px solid #f5bf60 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 18px 45px rgba(0, 30, 40, 0.26);
+}
+
+#root .ps-page .ps-card.ps-card-featured::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(
+    45deg,
+    transparent 50%,
+    #f5bf60 50%
+  );
+  pointer-events: none;
+  z-index: 3;
+}
+
+#root .ps-page .ps-card.ps-card-featured:hover {
+  transform: translateY(-20px);
+}
+
+/* =========================
+   10. SERVICE CARD TITLE
+========================= */
+
+#root .ps-page .ps-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 78px;
+  margin: 0 0 15px !important;
+  padding: 0 3px !important;
+  text-align: center;
+}
+
+#root .ps-page .ps-card-title h2 {
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #032e39 !important;
+  -webkit-text-fill-color: #032e39 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 21px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-align: center !important;
+  text-transform: none !important;
+  overflow-wrap: anywhere;
+}
+
+/* =========================
+   11. ADMIN UPLOADED IMAGES
+========================= */
+
+#root .ps-page .ps-image {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  width: 100% !important;
+  height: 150px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #e1f1f2;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+#root .ps-page .ps-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  object-position: center;
+  border-radius: 0 !important;
+  transition: transform 0.5s ease;
+}
+
+#root .ps-page .ps-card:hover .ps-image img {
+  transform: scale(1.06);
+}
+
+/* Image fallback */
+
+#root .ps-page .ps-image-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    #e9f8f9,
+    #c6e7e9
+  );
+  color: #007581;
+}
+
+/* =========================
+   12. CIRCULAR LEGAL ICON
+========================= */
+
+#root .ps-page .ps-card-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  margin: -25px auto 16px !important;
+  background: linear-gradient(
+    145deg,
+    #007581,
+    #1698a3
+  );
+  color: #ffffff !important;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 5px 12px rgba(0, 117, 129, 0.2);
+  z-index: 2;
+}
+
+#root .ps-page .ps-card-icon svg {
+  width: 27px;
+  height: 27px;
+  color: #ffffff !important;
+}
+
+#root .ps-page .ps-card-featured .ps-card-icon {
+  background: #f5bf60;
+  color: #032e39 !important;
+}
+
+#root .ps-page .ps-card-featured .ps-card-icon svg {
+  color: #032e39 !important;
+}
+
+/* =========================
+   13. CARD CONTENT
+========================= */
+
+#root .ps-page .ps-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0 3px !important;
+  background: transparent !important;
+  text-align: center;
+}
+
+#root .ps-page .ps-card-label {
+  display: block;
+  margin: 0 0 12px;
+  color: #007581 !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+#root .ps-page .ps-card-content p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+  width: 100%;
+  margin: 0 0 18px !important;
+  color: #526b73 !important;
+  -webkit-text-fill-color: #526b73 !important;
+  font-size: 13px !important;
+  line-height: 1.75 !important;
+  text-align: center !important;
+  overflow-wrap: anywhere;
+}
+
+#root .ps-page .ps-card-divider {
+  width: 100%;
+  height: 1px;
+  margin: auto 0 15px;
+  background: #dce8ea;
+}
+
+/* =========================
+   14. PRACTICE CATEGORY
+========================= */
+
+#root .ps-page .ps-card-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  margin: 0 0 18px;
+}
+
+#root .ps-page .ps-card-category span {
+  color: #71868c !important;
+  font-size: 11px;
+}
+
+#root .ps-page .ps-card-category strong {
+  color: #007581 !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* =========================
+   15. CARD FOOTER
+========================= */
+
+#root .ps-page .ps-card-footer {
+  width: 100%;
+  margin-top: auto !important;
+  padding: 15px 0 0 !important;
+  border-top: 1px solid #e0eaec;
+}
+
+/* =========================
+   16. VIEW DETAILS BUTTON
+========================= */
+
+#root .ps-page .ps-details-button {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100% !important;
+  min-height: 44px;
+  margin: 0 !important;
+  padding: 12px 8px !important;
+  background: #007581 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  border: 1px solid #007581 !important;
+  border-radius: 5px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-align: center;
+  text-decoration: none !important;
+  transition: background 0.25s ease;
+}
+
+#root .ps-page .ps-details-button svg {
+  flex-shrink: 0;
+  color: inherit !important;
+  transition: transform 0.25s ease;
+}
+
+#root .ps-page .ps-details-button:hover {
+  background: #034653 !important;
+  border-color: #034653 !important;
+}
+
+#root .ps-page .ps-details-button:hover svg {
+  transform: translateX(3px);
+}
+
+#root .ps-page .ps-card-featured .ps-details-button {
+  background: #f5bf60 !important;
+  color: #032e39 !important;
+  -webkit-text-fill-color: #032e39 !important;
+  border-color: #f5bf60 !important;
+}
+
+#root .ps-page .ps-card-featured .ps-details-button:hover {
+  background: #eeb24d !important;
+  border-color: #eeb24d !important;
+}
+
+#root .ps-page .ps-no-link {
+  display: block;
+  padding: 12px 5px;
+  color: #60777d;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* =========================
+   17. VIEW ALL BUTTON
+========================= */
+
+#root .ps-page .ps-view-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  margin: 65px 0 30px !important;
+}
+
+#root .ps-page .ps-view-all > span {
+  flex: 1;
+  max-width: 180px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+#root .ps-page .ps-view-all button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 14px 26px !important;
+  background: #ffffff !important;
+  color: #034653 !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 7px !important;
+  font-size: 13px !important;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+#root .ps-page .ps-view-all button:hover {
+  background: #f5bf60 !important;
+  border-color: #f5bf60 !important;
+}
+
+/* =========================
+   18. PROFESSIONAL VALUES
+========================= */
+
+#root .ps-page .ps-values {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  max-width: 850px;
+  margin: 0 auto 20px !important;
+  padding: 22px 30px !important;
+  background: rgba(3, 46, 57, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+#root .ps-page .ps-values > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#root .ps-page .ps-values svg {
+  flex-shrink: 0;
+  color: #f5bf60;
+}
+
+#root .ps-page .ps-values span {
+  color: #ffffff !important;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+#root .ps-page .ps-values i {
+  width: 1px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* =========================
+   19. LEGAL DISCLAIMER
+========================= */
+
+#root .ps-page .ps-disclaimer {
+  max-width: 700px;
+  margin: 0 auto !important;
+  padding: 0 10px;
+  color: #d9f2f3 !important;
+  font-size: 12px !important;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =========================
+   20. BOTTOM WAVE
+========================= */
+
+#root .ps-page .ps-bottom-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 75px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+#root .ps-page .ps-bottom-wave svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================
+   21. EMPTY SEARCH RESULTS
+========================= */
+
+#root .ps-page .ps-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 280px;
+  padding: 40px 20px !important;
+  background: #ffffff;
+  color: #007581;
+  border-radius: 12px;
+  text-align: center;
+}
+
+#root .ps-page .ps-empty h2 {
+  margin: 0 !important;
+  color: #032e39 !important;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+#root .ps-page .ps-empty p {
+  margin: 0 !important;
+  color: #526b73 !important;
+  font-size: 14px;
+}
+
+#root .ps-page .ps-empty button {
+  padding: 12px 22px !important;
+  background: #007581 !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =========================
+   22. LOADING STATE
+========================= */
+
+#root .ps-page .ps-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 65vh;
+}
+
+#root .ps-page .ps-loading p {
+  color: #ffffff !important;
+}
+
+#root .ps-page .ps-spinner {
+  width: 45px;
+  height: 45px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #f5bf60;
+  border-radius: 50%;
+  animation: psSpin 0.8s linear infinite;
+}
+
+@keyframes psSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =====================================================
+   23. LARGE DESKTOP RESPONSIVE
+===================================================== */
+
+@media (min-width: 1500px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 128px) !important;
+  }
+
+  #root .ps-page .ps-card {
+    min-height: 490px;
+    padding: 20px 17px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 175px !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 23px !important;
+  }
+
+}
+
+/* =====================================================
+   24. STANDARD DESKTOP
+===================================================== */
+
+@media (max-width: 1399px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 64px) !important;
+  }
+
+  #root .ps-page .ps-card {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 19px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 130px !important;
+  }
+
+}
+
+/* =====================================================
+   25. LAPTOP RESPONSIVE - THREE COLUMNS
+===================================================== */
+
+@media (max-width: 1199px) {
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+  }
+
+  #root .ps-page .ps-card:nth-child(n) {
+    min-height: 420px;
+    padding: 16px !important;
+    border-radius: 12px !important;
+  }
+
+  #root .ps-page .ps-card.ps-card-featured {
+    transform: none !important;
+    margin: 0 !important;
+    padding: 16px !important;
+  }
+
+  #root .ps-page .ps-card-title {
+    min-height: 65px;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 23px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 180px !important;
+  }
+
+  #root .ps-page .ps-filters {
+    margin-bottom: 25px !important;
+  }
+
+  #root .ps-page .ps-view-all {
+    margin-top: 35px !important;
+  }
+
+}
+
+/* =====================================================
+   26. TABLET RESPONSIVE - TWO COLUMNS
+===================================================== */
+
+@media (max-width: 900px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 48px) !important;
+  }
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 190px !important;
+  }
+
+  #root .ps-page .ps-watermark {
+    width: 160px;
+    height: 160px;
+  }
+
+}
+
+/* =====================================================
+   27. MOBILE RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 767px) {
+
+  #root .ps-page {
+    padding: 24px 0 65px !important;
+  }
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 28px) !important;
+    max-width: 600px !important;
+  }
+
+  /* Mobile heading */
+
+  #root .ps-page .ps-heading {
+    margin-bottom: 20px !important;
+    padding: 8px 5px !important;
+  }
+
+  #root .ps-page .ps-eyebrow {
+    gap: 6px;
+    margin-bottom: 13px;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  #root .ps-page .ps-eyebrow span {
+    width: 15px;
+  }
+
+  #root .ps-page .ps-eyebrow svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  #root .ps-page .ps-heading h1 {
+    font-size: clamp(35px, 9vw, 48px) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.8px;
+    margin-bottom: 12px !important;
+  }
+
+  #root .ps-page .ps-heading p {
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+  }
+
+  #root .ps-page .ps-heading-divider {
+    width: 70px;
+    margin-top: 15px;
+  }
+
+  #root .ps-page .ps-watermark {
+    display: none;
+  }
+
+  /* Mobile search toolbar */
+
+  #root .ps-page .ps-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 15px !important;
+  }
+
+  #root .ps-page .ps-count {
+    justify-content: center;
+    font-size: 12px;
+  }
+
+  #root .ps-page .ps-count strong {
+    font-size: 21px;
+  }
+
+  #root .ps-page .ps-search {
+    width: 100% !important;
+    max-width: none;
+    min-height: 44px;
+  }
+
+  #root .ps-page .ps-search input {
+    font-size: 16px !important;
+  }
+
+  /* Mobile category filters */
+
+  #root .ps-page .ps-filters {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 7px;
+    margin-bottom: 18px !important;
+    padding-bottom: 8px !important;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  #root .ps-page .ps-filter {
+    min-height: 38px;
+    padding: 8px 12px !important;
+    font-size: 11px !important;
+  }
+
+  /* Mobile card grid */
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  #root .ps-page .ps-card:nth-child(n) {
+    min-height: 0 !important;
+    padding: 10px !important;
+    border-radius: 9px !important;
+  }
+
+  #root .ps-page .ps-card.ps-card-featured {
+    transform: none !important;
+    margin: 0 !important;
+    padding: 10px !important;
+    border-top: 4px solid #f5bf60 !important;
+    border-radius: 9px !important;
+  }
+
+  #root .ps-page .ps-card.ps-card-featured::before {
+    width: 25px;
+    height: 25px;
+  }
+
+  #root .ps-page .ps-card:hover {
+    transform: none !important;
+  }
+
+  /* Mobile card title */
+
+  #root .ps-page .ps-card-title {
+    min-height: 70px;
+    margin-bottom: 10px !important;
+    padding: 0 !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 16px !important;
+    line-height: 1.35 !important;
+  }
+
+  /* Mobile images */
+
+  #root .ps-page .ps-image {
+    height: 110px !important;
+    border-radius: 5px;
+  }
+
+  #root .ps-page .ps-image-fallback svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* Mobile legal icons */
+
+  #root .ps-page .ps-card-icon {
+    width: 42px;
+    height: 42px;
+    margin: -19px auto 12px !important;
+  }
+
+  #root .ps-page .ps-card-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  /* Mobile card content */
+
+  #root .ps-page .ps-card-content {
+    padding: 0 1px !important;
+  }
+
+  #root .ps-page .ps-card-label {
+    margin-bottom: 8px;
+    font-size: 9px;
+    letter-spacing: 0.8px;
+  }
+
+  #root .ps-page .ps-card-content p {
+    margin-bottom: 12px !important;
+    font-size: 12px !important;
+    line-height: 1.65 !important;
+    -webkit-line-clamp: 5;
+  }
+
+  #root .ps-page .ps-card-divider {
+    margin-bottom: 10px;
+  }
+
+  #root .ps-page .ps-card-category {
+    gap: 5px;
+    margin-bottom: 12px;
+  }
+
+  #root .ps-page .ps-card-category span {
+    font-size: 10px;
+  }
+
+  #root .ps-page .ps-card-category strong {
+    font-size: 11px;
+  }
+
+  #root .ps-page .ps-card-footer {
+    padding-top: 10px !important;
+  }
+
+  /* Mobile details button */
+
+  #root .ps-page .ps-details-button {
+    min-height: 44px;
+    gap: 5px;
+    padding: 10px 5px !important;
+    font-size: 11px !important;
+  }
+
+  #root .ps-page .ps-details-button svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* Mobile view all button */
+
+  #root .ps-page .ps-view-all {
+    gap: 8px;
+    margin: 25px 0 20px !important;
+  }
+
+  #root .ps-page .ps-view-all > span {
+    display: none;
+  }
+
+  #root .ps-page .ps-view-all button {
+    width: 100%;
+    min-height: 46px;
+    gap: 8px;
+    padding: 12px 15px !important;
+    font-size: 12px !important;
+  }
+
+  /* Mobile professional values */
+
+  #root .ps-page .ps-values {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 15px !important;
+    padding: 17px 8px !important;
+  }
+
+  #root .ps-page .ps-values > div {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  #root .ps-page .ps-values i {
+    display: none;
+  }
+
+  #root .ps-page .ps-values svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  #root .ps-page .ps-values span {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  /* Mobile disclaimer */
+
+  #root .ps-page .ps-disclaimer {
+    font-size: 11px !important;
+    line-height: 1.7;
+  }
+
+  #root .ps-page .ps-bottom-wave {
+    height: 45px;
+  }
+
+  /* Mobile empty state */
+
+  #root .ps-page .ps-empty {
+    min-height: 220px;
+    padding: 25px 15px !important;
+  }
+
+  #root .ps-page .ps-empty h2 {
+    font-size: 22px;
+  }
+
+}
+
+/* =====================================================
+   28. SMALL MOBILE DEVICES
+===================================================== */
+
+@media (max-width: 380px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 20px) !important;
+  }
+
+  #root .ps-page .ps-card-grid {
+    gap: 8px !important;
+  }
+
+  #root .ps-page .ps-card:nth-child(n),
+  #root .ps-page .ps-card.ps-card-featured {
+    padding: 8px !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 15px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 100px !important;
+  }
+
+  #root .ps-page .ps-details-button {
+    font-size: 10px !important;
+  }
+
+}
+
+/* =====================================================
+   29. EXTRA SMALL MOBILE
+===================================================== */
+
+@media (max-width: 340px) {
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 180px !important;
+  }
+
+  #root .ps-page .ps-card-title {
+    min-height: 0;
+    padding: 8px 0 !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 21px !important;
+  }
+
+  #root .ps-page .ps-card-content p {
+    font-size: 13px !important;
+  }
+
+}
+
+/* =====================================================
+   30. ACCESSIBILITY
+===================================================== */
+
+#root .ps-page a:focus-visible,
+#root .ps-page button:focus-visible {
+  outline: 3px solid #f5bf60 !important;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #root .ps-page *,
+  #root .ps-page *::before,
+  #root .ps-page *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}
+
+/* =====================================================
+   END - CUSTOM PAGES CSS
+===================================================== */

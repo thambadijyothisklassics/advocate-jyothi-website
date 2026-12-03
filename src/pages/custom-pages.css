@@ -1,0 +1,3783 @@
+
+/* ==================================================
+   ADVOCATE WEBSITE - PARTY SERVICES
+   DESIGN 21 - PREMIUM CLICKUP STYLE
+   DARK TEAL + AQUA + GOLD + WHITE
+================================================== */
+
+/* ==================================================
+   01. FULL WIDTH PAGE
+================================================== */
+
+#root :is(
+  main,
+  section,
+  .container,
+  .page-container,
+  .page-content,
+  .public-content
+):has(> .law-practice-page) {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Apply only to the service listing page */
+
+#root .law-practice-page:has(.law-practice-grid) {
+
+  --lp-navy: #032e39;
+  --lp-dark: #02232d;
+  --lp-blue: #007581;
+  --lp-light: #a7e1e5;
+  --lp-gold: #f5bf60;
+  --lp-white: #ffffff;
+  --lp-bg: #eaf8f9;
+  --lp-text: #476169;
+  --lp-border: #d5e6e9;
+
+  position: relative;
+
+  isolation: isolate;
+
+  width: 100% !important;
+  max-width: none !important;
+
+  min-height: 85vh;
+
+  margin: 0 !important;
+
+  padding: 42px 0 55px !important;
+
+  background:
+    radial-gradient(
+      circle at 95% 5%,
+      rgba(124, 229, 233, .25),
+      transparent 35%
+    ),
+    linear-gradient(
+      115deg,
+      #032e39 0%,
+      #075764 32%,
+      #138b98 70%,
+      #48bac4 100%
+    ) !important;
+
+  color: #ffffff !important;
+
+  overflow: hidden;
+
+}
+
+/* ==================================================
+   02. BACKGROUND DECORATIONS
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: -350px;
+  right: -200px;
+
+  width: 750px;
+  height: 750px;
+
+  border: 1px solid rgba(255,255,255,.15);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)::after {
+
+  content: "";
+
+  position: absolute;
+
+  bottom: -350px;
+  left: -220px;
+
+  width: 650px;
+  height: 650px;
+
+  border: 1px solid rgba(255,255,255,.12);
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,.035);
+
+  pointer-events: none;
+
+  z-index: -1;
+
+}
+
+/* ==================================================
+   03. MAIN CONTAINER
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-container {
+
+  position: relative;
+
+  width: calc(100% - 96px) !important;
+
+  max-width: 1680px !important;
+
+  margin: 0 auto !important;
+
+  padding: 0 !important;
+
+}
+
+/* ==================================================
+   04. CENTERED HERO HEADER
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-header {
+
+  position: relative !important;
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100% !important;
+
+  min-height: 0 !important;
+  height: auto !important;
+
+  margin: 0 0 25px !important;
+
+  padding: 15px 20px 25px !important;
+
+  background: transparent !important;
+
+  border: none !important;
+
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  text-align: center !important;
+
+  overflow: visible !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-header::before,
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-header::after {
+
+  display: none !important;
+
+}
+
+/* ==================================================
+   05. HEADER CONTENT
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-header-content {
+
+  position: relative !important;
+
+  width: 100% !important;
+
+  max-width: 850px !important;
+
+  margin: 0 auto !important;
+
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  text-align: center !important;
+
+  z-index: 2;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-eyebrow {
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin: 0 0 16px !important;
+
+  color: #f5bf60 !important;
+
+  font-size: 12px !important;
+
+  font-weight: 700;
+
+  letter-spacing: 2.5px;
+
+  text-transform: uppercase;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-eyebrow span,
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-eyebrow svg {
+
+  color: #f5bf60 !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-eyebrow::before,
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-eyebrow::after {
+
+  content: "";
+
+  width: 35px;
+  height: 1px;
+
+  background: #f5bf60;
+
+  opacity: .8;
+
+}
+
+/* ==================================================
+   06. MAIN TITLE
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-header h1 {
+
+  margin: 0 0 15px !important;
+
+  padding: 0 !important;
+
+  color: #ffffff !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size: clamp(42px, 5vw, 72px) !important;
+
+  font-weight: 700 !important;
+
+  line-height: 1.12 !important;
+
+  letter-spacing: -1.5px;
+
+  text-align: center !important;
+
+  text-transform: none !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-header h2 {
+
+  margin: 0 0 14px !important;
+
+  color: #bceff1 !important;
+
+  -webkit-text-fill-color: #bceff1 !important;
+
+  font-family: Georgia, serif !important;
+
+  font-size: clamp(22px, 2.5vw, 32px) !important;
+
+  font-weight: 400 !important;
+
+  font-style: italic;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-header p {
+
+  max-width: 700px !important;
+
+  margin: 0 auto !important;
+
+  color: #e3f5f6 !important;
+
+  -webkit-text-fill-color: #e3f5f6 !important;
+
+  font-size: 15px !important;
+
+  line-height: 1.8 !important;
+
+  text-align: center !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-line {
+
+  width: 85px;
+
+  height: 2px;
+
+  margin: 18px auto !important;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f5bf60,
+    transparent
+  ) !important;
+
+}
+
+/* ==================================================
+   07. JUSTICE WATERMARK
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-decoration {
+
+  position: absolute !important;
+
+  top: 50% !important;
+
+  right: 30px !important;
+
+  width: 200px !important;
+  height: 200px !important;
+
+  transform: translateY(-50%) !important;
+
+  opacity: .08 !important;
+
+  color: #ffffff !important;
+
+  pointer-events: none;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-decoration svg {
+
+  color: #ffffff !important;
+
+}
+
+/* ==================================================
+   08. BREADCRUMB
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-breadcrumb {
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 10px !important;
+
+  margin-top: 18px !important;
+
+  padding: 0 !important;
+
+  border: none !important;
+
+  font-size: 12px;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-breadcrumb a {
+
+  color: #f5bf60 !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-breadcrumb span {
+
+  color: #ffffff !important;
+
+}
+
+/* ==================================================
+   09. SECTION INTRODUCTION
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-intro {
+
+  max-width: 850px !important;
+
+  margin: 0 auto 25px !important;
+
+  text-align: center;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-intro > span {
+
+  display: inline-block;
+
+  margin-bottom: 10px;
+
+  color: #f5bf60 !important;
+
+  font-size: 11px !important;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-intro h2 {
+
+  margin: 0 0 12px !important;
+
+  color: #ffffff !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+
+  font-family: Georgia, serif !important;
+
+  font-size: clamp(28px, 3vw, 40px) !important;
+
+  font-weight: 600;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-intro h2 em {
+
+  color: #bceff1 !important;
+
+  -webkit-text-fill-color: #bceff1 !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-intro p {
+
+  margin: 0 !important;
+
+  color: #e3f5f6 !important;
+
+  font-size: 14px !important;
+
+  line-height: 1.8;
+
+}
+
+/* ==================================================
+   10. SEARCH TOOLBAR
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-toolbar {
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  width: 100%;
+
+  margin: 0 0 18px !important;
+
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  border: none !important;
+
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-count {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-count strong {
+
+  color: #f5bf60 !important;
+
+  font-size: 23px !important;
+
+  font-weight: 700;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-search {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  width: 320px;
+
+  max-width: 100%;
+
+  min-height: 45px;
+
+  padding: 12px 15px !important;
+
+  background: #ffffff !important;
+
+  color: #007581 !important;
+
+  border: 1px solid #d5e6e9 !important;
+
+  border-radius: 7px !important;
+
+  box-shadow: none !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-search input {
+
+  flex: 1;
+
+  width: 100% !important;
+
+  min-width: 0;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  border: 0 !important;
+
+  outline: none !important;
+
+  background: transparent !important;
+
+  box-shadow: none !important;
+
+  color: #032e39 !important;
+
+  font-size: 13px !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-search input::placeholder {
+
+  color: #789095;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-search:focus-within {
+
+  outline: 2px solid #f5bf60;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-search button {
+
+  display: grid;
+
+  place-items: center;
+
+  background: transparent !important;
+
+  color: #007581 !important;
+
+  border: none !important;
+
+  padding: 3px !important;
+
+}
+
+/* ==================================================
+   11. CATEGORY FILTERS
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-filters {
+
+  display: flex !important;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin: 0 0 45px !important;
+
+  padding: 0 !important;
+
+  background: transparent !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-filter {
+
+  flex-shrink: 0;
+
+  min-height: 36px;
+
+  padding: 10px 17px !important;
+
+  border: 1px solid
+    rgba(255,255,255,.35) !important;
+
+  border-radius: 6px !important;
+
+  background: rgba(255,255,255,.08) !important;
+
+  color: #ffffff !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+
+  font-size: 12px !important;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition: .25s ease;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-filter:hover {
+
+  background: rgba(255,255,255,.2) !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-filter.active,
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-filter[aria-pressed="true"] {
+
+  background: #f5bf60 !important;
+
+  color: #032e39 !important;
+
+  -webkit-text-fill-color: #032e39 !important;
+
+  border-color: #f5bf60 !important;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+
+}
+
+/* ==================================================
+   12. CLICKUP STYLE SIX COLUMN GRID
+================================================== */
+
+#root .law-practice-page
+.law-practice-grid,
+
+#root .law-practice-page
+.law-practice-grid.compact {
+
+  display: grid !important;
+
+  grid-template-columns:
+    repeat(6, minmax(0, 1fr)) !important;
+
+  align-items: stretch;
+
+  gap: 0 !important;
+
+  width: 100% !important;
+
+  max-width: none !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+}
+
+/* ==================================================
+   13. PREMIUM WHITE CARDS
+================================================== */
+
+#root .law-practice-page
+.law-practice-card {
+
+  position: relative !important;
+
+  display: flex !important;
+
+  flex-direction: column;
+
+  width: 100% !important;
+
+  min-width: 0;
+
+  min-height: 450px;
+
+  margin: 0 !important;
+
+  padding: 16px 12px !important;
+
+  background: #ffffff !important;
+
+  color: #032e39 !important;
+
+  border: 1px solid #dce8ea !important;
+
+  border-radius: 0 !important;
+
+  box-shadow:
+    0 8px 25px rgba(0,30,40,.12) !important;
+
+  overflow: hidden;
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+
+}
+
+#root .law-practice-page
+.law-practice-card:first-child {
+
+  border-radius: 12px 0 0 12px !important;
+
+}
+
+#root .law-practice-page
+.law-practice-card:last-child {
+
+  border-radius: 0 12px 12px 0 !important;
+
+}
+
+#root .law-practice-page
+.law-practice-card:only-child {
+
+  border-radius: 12px !important;
+
+}
+
+#root .law-practice-page
+.law-practice-card:hover {
+
+  transform: translateY(-7px);
+
+  border-color: #a8d9dc !important;
+
+  box-shadow:
+    0 20px 40px rgba(0,30,40,.22) !important;
+
+  z-index: 4;
+
+}
+
+/* ==================================================
+   14. RAISED THIRD CARD
+================================================== */
+
+#root .law-practice-page
+.law-practice-card:nth-child(3) {
+
+  z-index: 3;
+
+  transform: translateY(-15px);
+
+  margin-bottom: -30px !important;
+
+  padding-top: 20px !important;
+
+  padding-bottom: 28px !important;
+
+  border-top: 5px solid #f5bf60 !important;
+
+  border-radius: 12px !important;
+
+  box-shadow:
+    0 18px 45px rgba(0,30,40,.26) !important;
+
+}
+
+#root .law-practice-page
+.law-practice-card:nth-child(3):hover {
+
+  transform: translateY(-20px);
+
+}
+
+#root .law-practice-page
+.law-practice-card:nth-child(3)::before {
+
+  display: block !important;
+
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 48px;
+  height: 48px;
+
+  background: linear-gradient(
+    45deg,
+    transparent 50%,
+    #f5bf60 50%
+  ) !important;
+
+  pointer-events: none;
+
+  z-index: 5;
+
+}
+
+/* ==================================================
+   15. EXISTING ADMIN IMAGES
+================================================== */
+
+#root .law-practice-page
+.law-practice-image {
+
+  position: relative;
+
+  display: block !important;
+
+  width: 100% !important;
+
+  height: 145px !important;
+
+  flex-shrink: 0;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  overflow: hidden;
+
+  background: #e1f1f2 !important;
+
+  border-radius: 6px !important;
+
+}
+
+#root .law-practice-page
+.law-practice-image img {
+
+  display: block !important;
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  max-width: none !important;
+
+  margin: 0 !important;
+
+  object-fit: cover !important;
+
+  object-position: center;
+
+  border-radius: 0 !important;
+
+  transition: transform .5s ease;
+
+}
+
+#root .law-practice-page
+.law-practice-card:hover
+.law-practice-image img {
+
+  transform: scale(1.07);
+
+}
+
+/* Remove old image overlay */
+
+#root .law-practice-page
+.law-practice-image-overlay {
+
+  background: transparent !important;
+
+}
+
+/* ==================================================
+   16. IMAGE CATEGORY
+================================================== */
+
+#root .law-practice-page
+.law-image-category {
+
+  position: absolute;
+
+  left: 8px;
+
+  bottom: 8px;
+
+  max-width: calc(100% - 16px);
+
+  padding: 6px 9px !important;
+
+  background: rgba(3,46,57,.88) !important;
+
+  color: #ffffff !important;
+
+  border: none !important;
+
+  border-radius: 4px !important;
+
+  font-size: 10px !important;
+
+  font-weight: 600;
+
+}
+
+/* Remove duplicate image arrow */
+
+#root .law-practice-page
+.law-image-arrow {
+
+  display: none !important;
+
+}
+
+/* ==================================================
+   17. IMAGE FALLBACK
+================================================== */
+
+#root .law-practice-page
+.law-practice-image-fallback {
+
+  display: flex !important;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  width: 100%;
+
+  height: 100%;
+
+  background: linear-gradient(
+    135deg,
+    #e9f8f9,
+    #c6e7e9
+  ) !important;
+
+  color: #007581 !important;
+
+}
+
+#root .law-practice-page
+.law-practice-image-fallback svg {
+
+  color: #007581 !important;
+
+  width: 45px;
+  height: 45px;
+
+}
+
+#root .law-practice-page
+.law-practice-image-fallback span {
+
+  color: #034653 !important;
+
+  font-family: Georgia, serif !important;
+
+  font-size: 13px !important;
+
+}
+
+/* ==================================================
+   18. CARD CONTENT
+================================================== */
+
+#root .law-practice-page
+.law-practice-card-content {
+
+  position: relative;
+
+  display: flex !important;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  flex: 1;
+
+  width: 100%;
+
+  min-width: 0;
+
+  padding: 0 3px 4px !important;
+
+  background: #ffffff !important;
+
+  text-align: center !important;
+
+}
+
+/* ==================================================
+   19. CIRCULAR LEGAL ICON
+================================================== */
+
+#root .law-practice-page
+.law-practice-card-icon {
+
+  position: relative;
+
+  display: grid !important;
+
+  place-items: center;
+
+  flex-shrink: 0;
+
+  width: 52px !important;
+
+  height: 52px !important;
+
+  margin: -24px auto 15px !important;
+
+  background: linear-gradient(
+    145deg,
+    #007581,
+    #1698a3
+  ) !important;
+
+  color: #ffffff !important;
+
+  border: 3px solid #ffffff !important;
+
+  border-radius: 50% !important;
+
+  box-shadow:
+    0 5px 12px rgba(0,117,129,.18);
+
+  z-index: 2;
+
+}
+
+#root .law-practice-page
+.law-practice-card-icon svg {
+
+  width: 25px !important;
+
+  height: 25px !important;
+
+  color: #ffffff !important;
+
+}
+
+#root .law-practice-page
+.law-practice-card:nth-child(3)
+.law-practice-card-icon {
+
+  background: #f5bf60 !important;
+
+  color: #032e39 !important;
+
+}
+
+#root .law-practice-page
+.law-practice-card:nth-child(3)
+.law-practice-card-icon svg {
+
+  color: #032e39 !important;
+
+}
+
+/* ==================================================
+   20. CARD TITLES
+================================================== */
+
+#root .law-practice-page
+.law-practice-card h2 {
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 60px;
+
+  width: 100%;
+
+  margin: 0 0 14px !important;
+
+  padding: 0 !important;
+
+  color: #032e39 !important;
+
+  -webkit-text-fill-color: #032e39 !important;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size: 21px !important;
+
+  font-weight: 700 !important;
+
+  line-height: 1.3 !important;
+
+  text-align: center !important;
+
+  text-transform: none !important;
+
+  overflow-wrap: anywhere;
+
+}
+
+/* ==================================================
+   21. CARD DESCRIPTION
+================================================== */
+
+#root .law-practice-page
+.law-practice-card-content > p {
+
+  display: -webkit-box;
+
+  -webkit-box-orient: vertical;
+
+  -webkit-line-clamp: 5;
+
+  overflow: hidden;
+
+  width: 100%;
+
+  min-height: 80px;
+
+  margin: 0 0 18px !important;
+
+  color: #536b72 !important;
+
+  -webkit-text-fill-color: #536b72 !important;
+
+  font-size: 13px !important;
+
+  font-weight: 400;
+
+  line-height: 1.7 !important;
+
+  text-align: center !important;
+
+  overflow-wrap: anywhere;
+
+}
+
+/* ==================================================
+   22. EXISTING DYNAMIC FACTS
+================================================== */
+
+#root .law-practice-page
+.law-practice-facts {
+
+  display: flex !important;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 10px;
+
+  width: 100%;
+
+  margin: 0 0 18px !important;
+
+  padding: 15px 0 0 !important;
+
+  border-top: 1px solid #dce8ea;
+
+}
+
+#root .law-practice-page
+.law-practice-facts span {
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 5px;
+
+  color: #60777d !important;
+
+  font-size: 11px !important;
+
+  line-height: 1.6;
+
+  text-align: center;
+
+}
+
+#root .law-practice-page
+.law-practice-facts b,
+
+#root .law-practice-page
+.law-practice-facts svg {
+
+  color: #007581 !important;
+
+}
+
+/* ==================================================
+   23. CARD FOOTER
+================================================== */
+
+#root .law-practice-page
+.law-practice-card-footer {
+
+  width: 100% !important;
+
+  margin-top: auto !important;
+
+  padding: 15px 0 0 !important;
+
+  border-top: 1px solid #e0eaec !important;
+
+}
+
+/* ==================================================
+   24. VIEW DETAILS BUTTON
+================================================== */
+
+#root .law-practice-page
+.law-practice-link {
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  width: 100% !important;
+
+  min-height: 44px;
+
+  padding: 12px 9px !important;
+
+  background: #007581 !important;
+
+  color: #ffffff !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+
+  border: 1px solid #007581 !important;
+
+  border-radius: 5px !important;
+
+  font-size: 12px !important;
+
+  font-weight: 700 !important;
+
+  text-decoration: none !important;
+
+  text-align: center;
+
+  transition:
+    background .25s ease,
+    box-shadow .25s ease;
+
+}
+
+#root .law-practice-page
+.law-practice-link span {
+
+  color: inherit !important;
+
+  -webkit-text-fill-color: inherit !important;
+
+}
+
+#root .law-practice-page
+.law-practice-link svg {
+
+  flex-shrink: 0;
+
+  width: 17px;
+  height: 17px;
+
+  color: inherit !important;
+
+  transition: transform .25s ease;
+
+}
+
+#root .law-practice-page
+.law-practice-link:hover {
+
+  background: #034653 !important;
+
+  border-color: #034653 !important;
+
+  box-shadow:
+    0 5px 15px rgba(0,117,129,.2);
+
+}
+
+#root .law-practice-page
+.law-practice-link:hover svg {
+
+  transform: translateX(3px);
+
+}
+
+/* Gold button for raised card */
+
+#root .law-practice-page
+.law-practice-card:nth-child(3)
+.law-practice-link {
+
+  background: #f5bf60 !important;
+
+  color: #032e39 !important;
+
+  -webkit-text-fill-color: #032e39 !important;
+
+  border-color: #f5bf60 !important;
+
+}
+
+#root .law-practice-page
+.law-practice-card:nth-child(3)
+.law-practice-link:hover {
+
+  background: #eeb24d !important;
+
+  border-color: #eeb24d !important;
+
+}
+
+/* ==================================================
+   25. EMPTY SEARCH RESULTS
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-empty {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 15px;
+
+  min-height: 280px;
+
+  padding: 40px 20px !important;
+
+  background: rgba(255,255,255,.95) !important;
+
+  border: 1px solid #d5e6e9 !important;
+
+  border-radius: 15px !important;
+
+  color: #007581 !important;
+
+  text-align: center;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-empty h1,
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-empty h2 {
+
+  color: #032e39 !important;
+
+  font-family: Georgia, serif !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-empty p {
+
+  color: #536b72 !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-empty button,
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-empty a {
+
+  padding: 12px 22px !important;
+
+  background: #007581 !important;
+
+  color: #ffffff !important;
+
+  border: none !important;
+
+  border-radius: 6px !important;
+
+}
+
+/* ==================================================
+   26. PROFESSIONAL INFORMATION FOOTER
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-bottom {
+
+  display: flex !important;
+
+  align-items: center;
+
+  gap: 22px;
+
+  width: 100%;
+
+  margin: 60px 0 0 !important;
+
+  padding: 25px 30px !important;
+
+  background: rgba(3,46,57,.45) !important;
+
+  color: #ffffff !important;
+
+  border: 1px solid
+    rgba(255,255,255,.2) !important;
+
+  border-radius: 12px !important;
+
+  box-shadow: none !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-bottom-icon {
+
+  display: grid;
+
+  place-items: center;
+
+  flex-shrink: 0;
+
+  width: 65px;
+
+  height: 65px;
+
+  background: rgba(255,255,255,.08) !important;
+
+  color: #f5bf60 !important;
+
+  border: 1px solid
+    rgba(255,255,255,.15);
+
+  border-radius: 12px !important;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-bottom h3 {
+
+  margin: 0 0 8px !important;
+
+  color: #ffffff !important;
+
+  font-family: Georgia, serif !important;
+
+  font-size: 24px !important;
+
+  font-weight: 600;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-bottom p {
+
+  margin: 0 !important;
+
+  color: #dceff1 !important;
+
+  font-size: 13px !important;
+
+  line-height: 1.8;
+
+}
+
+#root .law-practice-page:has(.law-practice-grid)
+.law-practice-bottom a {
+
+  display: inline-flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  gap: 10px;
+
+  margin-left: auto;
+
+  padding: 14px 24px !important;
+
+  background: #f5bf60 !important;
+
+  color: #032e39 !important;
+
+  -webkit-text-fill-color: #032e39 !important;
+
+  border: 1px solid #f5bf60 !important;
+
+  border-radius: 6px !important;
+
+  font-size: 13px !important;
+
+  font-weight: 700;
+
+  text-decoration: none !important;
+
+}
+
+/* ==================================================
+   27. LARGE DESKTOP
+================================================== */
+
+@media (min-width: 1500px) {
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-container {
+
+    width: calc(100% - 128px) !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card {
+
+    min-height: 490px;
+
+    padding: 20px 17px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-image {
+
+    height: 165px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card h2 {
+
+    font-size: 23px !important;
+
+  }
+
+}
+
+/* ==================================================
+   28. STANDARD DESKTOP
+================================================== */
+
+@media (max-width: 1399px) {
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-container {
+
+    width: calc(100% - 64px) !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card {
+
+    padding-left: 10px !important;
+
+    padding-right: 10px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card h2 {
+
+    font-size: 19px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-image {
+
+    height: 125px !important;
+
+  }
+
+}
+
+/* ==================================================
+   29. LAPTOP RESPONSIVE
+================================================== */
+
+@media (max-width: 1199px) {
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-container {
+
+    width: calc(100% - 64px) !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-grid,
+
+  #root .law-practice-page
+  .law-practice-grid.compact {
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr)) !important;
+
+    gap: 18px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card {
+
+    min-height: 420px;
+
+    padding: 16px !important;
+
+    border-radius: 12px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card:nth-child(3) {
+
+    transform: none;
+
+    margin-bottom: 0 !important;
+
+    padding: 16px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card:nth-child(3):hover {
+
+    transform: translateY(-5px);
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card h2 {
+
+    font-size: 23px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-image {
+
+    height: 175px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-filters {
+
+    margin-bottom: 25px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-bottom {
+
+    margin-top: 30px !important;
+
+  }
+
+}
+
+/* ==================================================
+   30. TABLET RESPONSIVE
+================================================== */
+
+@media (max-width: 900px) {
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-container {
+
+    width: calc(100% - 48px) !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-grid,
+
+  #root .law-practice-page
+  .law-practice-grid.compact {
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 16px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card {
+
+    min-height: 410px;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-image {
+
+    height: 185px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-decoration {
+
+    width: 150px !important;
+
+    height: 150px !important;
+
+    opacity: .06 !important;
+
+  }
+
+}
+
+/* ==================================================
+   31. MOBILE RESPONSIVE
+================================================== */
+
+@media (max-width: 767px) {
+
+  #root .law-practice-page:has(.law-practice-grid) {
+
+    padding: 24px 0 30px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-container {
+
+    width: calc(100% - 28px) !important;
+
+    max-width: 600px !important;
+
+  }
+
+  /* Mobile hero */
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-header {
+
+    min-height: 0 !important;
+
+    margin-bottom: 20px !important;
+
+    padding: 12px 5px !important;
+
+    border-radius: 0 !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-header-content {
+
+    text-align: center !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-eyebrow {
+
+    gap: 6px;
+
+    margin-bottom: 12px !important;
+
+    font-size: 9px !important;
+
+    letter-spacing: 1px;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-eyebrow::before,
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-eyebrow::after {
+
+    width: 15px;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-eyebrow svg {
+
+    width: 16px;
+
+    height: 16px;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-header h1 {
+
+    font-size:
+      clamp(34px, 9vw, 48px) !important;
+
+    letter-spacing: -.8px;
+
+    line-height: 1.2 !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-header h2 {
+
+    font-size: 22px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-header p {
+
+    font-size: 13px !important;
+
+    line-height: 1.7 !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-decoration {
+
+    display: none !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-breadcrumb {
+
+    font-size: 11px;
+
+  }
+
+  /* Mobile introduction */
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-intro {
+
+    margin-bottom: 20px !important;
+
+    padding: 0 5px;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-intro > span {
+
+    font-size: 9px !important;
+
+    letter-spacing: 1.2px;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-intro h2 {
+
+    font-size: 27px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-intro p {
+
+    font-size: 12px !important;
+
+  }
+
+  /* Mobile search */
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-toolbar {
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 12px;
+
+    margin-bottom: 14px !important;
+
+    padding: 0 !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-count {
+
+    justify-content: center;
+
+    font-size: 12px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-count strong {
+
+    font-size: 20px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-search {
+
+    width: 100% !important;
+
+    max-width: none !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-search input {
+
+    font-size: 16px !important;
+
+  }
+
+  /* Mobile category filters */
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-filters {
+
+    justify-content: flex-start;
+
+    flex-wrap: nowrap;
+
+    gap: 7px;
+
+    margin-bottom: 18px !important;
+
+    padding-bottom: 8px !important;
+
+    overflow-x: auto;
+
+    scrollbar-width: thin;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-filter {
+
+    min-height: 36px;
+
+    padding: 8px 12px !important;
+
+    font-size: 11px !important;
+
+  }
+
+  /* Mobile two-column cards */
+
+  #root .law-practice-page
+  .law-practice-grid,
+
+  #root .law-practice-page
+  .law-practice-grid.compact {
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 10px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card {
+
+    min-height: 0 !important;
+
+    padding: 10px !important;
+
+    border-radius: 9px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card:first-child,
+
+  #root .law-practice-page
+  .law-practice-card:last-child {
+
+    border-radius: 9px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card:nth-child(3) {
+
+    transform: none !important;
+
+    margin: 0 !important;
+
+    padding: 10px !important;
+
+    border-top: 4px solid #f5bf60 !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card:hover {
+
+    transform: none !important;
+
+  }
+
+  /* Mobile card images */
+
+  #root .law-practice-page
+  .law-practice-image {
+
+    height: 110px !important;
+
+    aspect-ratio: auto !important;
+
+    border-radius: 5px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-image-category {
+
+    left: 5px;
+
+    bottom: 5px;
+
+    max-width: calc(100% - 10px);
+
+    padding: 4px 6px !important;
+
+    font-size: 8px !important;
+
+  }
+
+  /* Mobile card content */
+
+  #root .law-practice-page
+  .law-practice-card-content {
+
+    padding: 0 1px 2px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card-icon {
+
+    width: 40px !important;
+
+    height: 40px !important;
+
+    margin: -18px auto 10px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card-icon svg {
+
+    width: 20px !important;
+
+    height: 20px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card h2 {
+
+    min-height: 62px;
+
+    margin-bottom: 10px !important;
+
+    font-size: 16px !important;
+
+    line-height: 1.3 !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card-content > p {
+
+    min-height: 0 !important;
+
+    margin-bottom: 12px !important;
+
+    font-size: 11px !important;
+
+    line-height: 1.65 !important;
+
+    -webkit-line-clamp: 5;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-facts {
+
+    gap: 7px;
+
+    margin-bottom: 12px !important;
+
+    padding-top: 10px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-facts span {
+
+    font-size: 10px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card-footer {
+
+    padding-top: 10px !important;
+
+  }
+
+  /* Mobile details button */
+
+  #root .law-practice-page
+  .law-practice-link {
+
+    min-height: 44px;
+
+    gap: 5px;
+
+    padding: 10px 5px !important;
+
+    font-size: 11px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-link svg {
+
+    width: 14px;
+
+    height: 14px;
+
+  }
+
+  /* Mobile information footer */
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-bottom {
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 25px !important;
+
+    padding: 22px 18px !important;
+
+    text-align: center;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-bottom-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-bottom h3 {
+
+    font-size: 21px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-bottom p {
+
+    font-size: 12px !important;
+
+  }
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-bottom a {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+  }
+
+}
+
+/* ==================================================
+   32. SMALL MOBILE DEVICES
+================================================== */
+
+@media (max-width: 380px) {
+
+  #root .law-practice-page:has(.law-practice-grid)
+  .law-practice-container {
+
+    width: calc(100% - 20px) !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-grid,
+
+  #root .law-practice-page
+  .law-practice-grid.compact {
+
+    gap: 8px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card {
+
+    padding: 8px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card h2 {
+
+    font-size: 15px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-image {
+
+    height: 95px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-link {
+
+    font-size: 10px !important;
+
+  }
+
+}
+
+/* ==================================================
+   33. EXTRA SMALL MOBILE
+================================================== */
+
+@media (max-width: 320px) {
+
+  #root .law-practice-page
+  .law-practice-grid,
+
+  #root .law-practice-page
+  .law-practice-grid.compact {
+
+    grid-template-columns:
+      minmax(0, 1fr) !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-image {
+
+    height: 165px !important;
+
+  }
+
+  #root .law-practice-page
+  .law-practice-card h2 {
+
+    min-height: 0;
+
+    font-size: 20px !important;
+
+  }
+
+}
+
+/* ==================================================
+   34. ACCESSIBILITY
+================================================== */
+
+#root .law-practice-page:has(.law-practice-grid)
+a:focus-visible,
+
+#root .law-practice-page:has(.law-practice-grid)
+button:focus-visible {
+
+  outline: 3px solid #f5bf60 !important;
+
+  outline-offset: 3px;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #root .law-practice-page *,
+
+  #root .law-practice-page *::before,
+
+  #root .law-practice-page *::after {
+
+    animation: none !important;
+
+    transition: none !important;
+
+    scroll-behavior: auto !important;
+
+  }
+
+}
+
+/* ==================================================
+   END - PREMIUM PARTY SERVICES DESIGN
+================================================== */
+
+/* =========================================
+   ADVOCATE JYOTHI - PARTY SERVICES
+   PREMIUM TEAL + GOLD CORPORATE DESIGN
+========================================= */
+
+#root .ps-page {
+  --ps-dark: #032e39;
+  --ps-deep: #02232d;
+  --ps-teal: #007581;
+  --ps-aqua: #48bac4;
+  --ps-gold: #f5bf60;
+  --ps-white: #ffffff;
+  --ps-text: #526b73;
+
+  position: relative;
+  isolation: isolate;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 85vh;
+  margin: 0 !important;
+  padding: 45px 0 100px !important;
+
+  background:
+    radial-gradient(
+      circle at 95% 5%,
+      rgba(155, 240, 245, 0.25),
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      #032e39 0%,
+      #075763 35%,
+      #138b98 75%,
+      #48bac4 100%
+    ) !important;
+
+  color: #ffffff;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#root .ps-page *,
+#root .ps-page *::before,
+#root .ps-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   FULL WIDTH PAGE ALIGNMENT
+========================================= */
+
+#root :is(
+  main,
+  .container,
+  .page-container,
+  .page-content,
+  .public-content
+):has(> .ps-page) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#root .ps-page .ps-container {
+  position: relative;
+  z-index: 2;
+  width: calc(100% - 96px) !important;
+  max-width: 1680px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+/* =========================================
+   BACKGROUND DECORATIONS
+========================================= */
+
+#root .ps-page .ps-orbit {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+#root .ps-page .ps-orbit-one {
+  width: 750px;
+  height: 750px;
+  top: -400px;
+  right: -180px;
+}
+
+#root .ps-page .ps-orbit-two {
+  width: 650px;
+  height: 650px;
+  bottom: -350px;
+  left: -250px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+#root .ps-page .ps-watermark {
+  position: absolute;
+  top: 35px;
+  right: 4%;
+  width: 250px;
+  height: 250px;
+  color: #ffffff;
+  opacity: 0.07;
+  pointer-events: none;
+  z-index: -1;
+}
+
+#root .ps-page .ps-watermark svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+#root .ps-page .ps-heading {
+  position: relative;
+  max-width: 850px;
+  margin: 0 auto 30px !important;
+  padding: 15px 10px !important;
+  background: transparent !important;
+  border: none !important;
+  text-align: center !important;
+}
+
+#root .ps-page .ps-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #f5bf60 !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  line-height: 1.5;
+}
+
+#root .ps-page .ps-eyebrow span {
+  display: block;
+  width: 35px;
+  height: 1px;
+  background: #f5bf60;
+}
+
+#root .ps-page .ps-eyebrow svg {
+  flex-shrink: 0;
+  color: #f5bf60 !important;
+}
+
+#root .ps-page .ps-heading h1 {
+  margin: 0 0 18px !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(44px, 5vw, 76px) !important;
+  font-weight: 600 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -1.5px;
+  text-align: center !important;
+  text-transform: none !important;
+}
+
+#root .ps-page .ps-heading h1 em {
+  color: #c4f0f1 !important;
+  -webkit-text-fill-color: #c4f0f1 !important;
+  font-weight: 400;
+  font-style: italic;
+}
+
+#root .ps-page .ps-heading p {
+  max-width: 650px;
+  margin: 0 auto !important;
+  color: #e1f5f6 !important;
+  -webkit-text-fill-color: #e1f5f6 !important;
+  font-size: 15px !important;
+  line-height: 1.8 !important;
+  text-align: center !important;
+}
+
+#root .ps-page .ps-heading-divider {
+  width: 100px;
+  height: 2px;
+  margin: 22px auto 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f5bf60,
+    transparent
+  );
+}
+
+/* =========================================
+   SEARCH TOOLBAR
+========================================= */
+
+#root .ps-page .ps-toolbar {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  width: 100%;
+  margin: 0 0 20px !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+#root .ps-page .ps-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #ffffff !important;
+  font-size: 14px;
+}
+
+#root .ps-page .ps-count svg {
+  color: #f5bf60;
+}
+
+#root .ps-page .ps-count strong {
+  color: #f5bf60 !important;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+#root .ps-page .ps-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 340px;
+  max-width: 100%;
+  min-height: 46px;
+  padding: 10px 15px !important;
+  background: #ffffff !important;
+  color: #007581;
+  border: 1px solid #d4e7e9;
+  border-radius: 7px;
+}
+
+#root .ps-page .ps-search > svg {
+  flex-shrink: 0;
+}
+
+#root .ps-page .ps-search input {
+  flex: 1;
+  width: 100% !important;
+  min-width: 0;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 4px 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #032e39 !important;
+  font-size: 13px !important;
+}
+
+#root .ps-page .ps-search input::placeholder {
+  color: #789095;
+}
+
+#root .ps-page .ps-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+#root .ps-page .ps-search button {
+  display: grid;
+  place-items: center;
+  padding: 4px !important;
+  border: none !important;
+  background: transparent !important;
+  color: #007581 !important;
+  cursor: pointer;
+}
+
+#root .ps-page .ps-search:focus-within {
+  outline: 2px solid #f5bf60;
+}
+
+/* =========================================
+   CATEGORY FILTERS
+========================================= */
+
+#root .ps-page .ps-filters {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0 0 45px !important;
+  padding: 0 !important;
+}
+
+#root .ps-page .ps-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 38px;
+  padding: 10px 18px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+#root .ps-page .ps-filter:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+#root .ps-page .ps-filter.active,
+#root .ps-page .ps-filter[aria-pressed="true"] {
+  background: #f5bf60 !important;
+  color: #032e39 !important;
+  border-color: #f5bf60 !important;
+}
+
+/* =========================================
+   DESKTOP SIX COLUMN CONNECTED CARDS
+========================================= */
+
+#root .ps-page .ps-card-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  gap: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#root .ps-page .ps-card {
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 460px;
+  margin: 0 !important;
+  padding: 18px 13px !important;
+  background: #ffffff !important;
+  color: #032e39 !important;
+  border: 1px solid #dce8ea !important;
+  border-radius: 0 !important;
+  box-shadow: 0 8px 25px rgba(0, 30, 40, 0.12);
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+#root .ps-page .ps-card:first-child {
+  border-radius: 12px 0 0 12px !important;
+}
+
+#root .ps-page .ps-card:last-child {
+  border-radius: 0 12px 12px 0 !important;
+}
+
+#root .ps-page .ps-card:only-child {
+  border-radius: 12px !important;
+}
+
+#root .ps-page .ps-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(0, 30, 40, 0.24);
+  z-index: 4;
+}
+
+/* =========================================
+   FEATURED FAMILY LAW CARD
+========================================= */
+
+#root .ps-page .ps-card.ps-card-featured {
+  position: relative;
+  z-index: 3;
+  transform: translateY(-15px);
+  margin-bottom: -30px !important;
+  padding-top: 20px !important;
+  padding-bottom: 28px !important;
+  border-top: 5px solid #f5bf60 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 18px 45px rgba(0, 30, 40, 0.26);
+}
+
+#root .ps-page .ps-card.ps-card-featured::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(
+    45deg,
+    transparent 50%,
+    #f5bf60 50%
+  );
+  pointer-events: none;
+}
+
+#root .ps-page .ps-card.ps-card-featured:hover {
+  transform: translateY(-20px);
+}
+
+/* =========================================
+   CARD TITLES
+========================================= */
+
+#root .ps-page .ps-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 78px;
+  margin: 0 0 15px !important;
+  padding: 0 3px !important;
+  text-align: center;
+}
+
+#root .ps-page .ps-card-title h2 {
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #032e39 !important;
+  -webkit-text-fill-color: #032e39 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 21px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-align: center !important;
+  text-transform: none !important;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   DYNAMIC ADMIN UPLOADED IMAGES
+========================================= */
+
+#root .ps-page .ps-image {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  width: 100% !important;
+  height: 150px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #e1f1f2;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+#root .ps-page .ps-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  object-position: center;
+  border-radius: 0 !important;
+  transition: transform 0.5s ease;
+}
+
+#root .ps-page .ps-card:hover .ps-image img {
+  transform: scale(1.06);
+}
+
+#root .ps-page .ps-image-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    #e9f8f9,
+    #c6e7e9
+  );
+  color: #007581;
+}
+
+/* =========================================
+   CIRCULAR LEGAL ICON
+========================================= */
+
+#root .ps-page .ps-card-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  margin: -25px auto 16px !important;
+  background: linear-gradient(
+    145deg,
+    #007581,
+    #1698a3
+  );
+  color: #ffffff !important;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 5px 12px rgba(0, 117, 129, 0.2);
+  z-index: 2;
+}
+
+#root .ps-page .ps-card-icon svg {
+  width: 27px;
+  height: 27px;
+  color: #ffffff !important;
+}
+
+#root .ps-page .ps-card-featured .ps-card-icon {
+  background: #f5bf60;
+  color: #032e39 !important;
+}
+
+#root .ps-page .ps-card-featured .ps-card-icon svg {
+  color: #032e39 !important;
+}
+
+/* =========================================
+   CARD INFORMATION
+========================================= */
+
+#root .ps-page .ps-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0 3px !important;
+  background: transparent !important;
+  text-align: center;
+}
+
+#root .ps-page .ps-card-label {
+  display: block;
+  margin: 0 0 12px;
+  color: #007581 !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+#root .ps-page .ps-card-content p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+  width: 100%;
+  margin: 0 0 18px !important;
+  color: #526b73 !important;
+  -webkit-text-fill-color: #526b73 !important;
+  font-size: 13px !important;
+  line-height: 1.75 !important;
+  text-align: center !important;
+  overflow-wrap: anywhere;
+}
+
+#root .ps-page .ps-card-divider {
+  width: 100%;
+  height: 1px;
+  margin: auto 0 15px;
+  background: #dce8ea;
+}
+
+#root .ps-page .ps-card-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  margin: 0 0 18px;
+}
+
+#root .ps-page .ps-card-category span {
+  color: #71868c !important;
+  font-size: 11px;
+}
+
+#root .ps-page .ps-card-category strong {
+  color: #007581 !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   CARD FOOTER AND BUTTON
+========================================= */
+
+#root .ps-page .ps-card-footer {
+  width: 100%;
+  margin-top: auto !important;
+  padding: 15px 0 0 !important;
+  border-top: 1px solid #e0eaec;
+}
+
+#root .ps-page .ps-details-button {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100% !important;
+  min-height: 44px;
+  margin: 0 !important;
+  padding: 12px 8px !important;
+  background: #007581 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  border: 1px solid #007581 !important;
+  border-radius: 5px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-align: center;
+  text-decoration: none !important;
+  transition: background 0.25s ease;
+}
+
+#root .ps-page .ps-details-button svg {
+  flex-shrink: 0;
+  color: inherit !important;
+  transition: transform 0.25s ease;
+}
+
+#root .ps-page .ps-details-button:hover {
+  background: #034653 !important;
+  border-color: #034653 !important;
+}
+
+#root .ps-page .ps-details-button:hover svg {
+  transform: translateX(3px);
+}
+
+#root .ps-page .ps-card-featured .ps-details-button {
+  background: #f5bf60 !important;
+  color: #032e39 !important;
+  -webkit-text-fill-color: #032e39 !important;
+  border-color: #f5bf60 !important;
+}
+
+#root .ps-page .ps-card-featured .ps-details-button:hover {
+  background: #eeb24d !important;
+  border-color: #eeb24d !important;
+}
+
+#root .ps-page .ps-no-link {
+  display: block;
+  padding: 12px 5px;
+  color: #60777d;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* =========================================
+   VIEW ALL PARTY SERVICES
+========================================= */
+
+#root .ps-page .ps-view-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  margin: 65px 0 30px !important;
+}
+
+#root .ps-page .ps-view-all > span {
+  flex: 1;
+  max-width: 180px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+#root .ps-page .ps-view-all button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 14px 26px !important;
+  background: #ffffff !important;
+  color: #034653 !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 7px !important;
+  font-size: 13px !important;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+#root .ps-page .ps-view-all button:hover {
+  background: #f5bf60 !important;
+  border-color: #f5bf60 !important;
+}
+
+/* =========================================
+   PROFESSIONAL VALUES
+========================================= */
+
+#root .ps-page .ps-values {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  max-width: 850px;
+  margin: 0 auto 20px !important;
+  padding: 22px 30px !important;
+  background: rgba(3, 46, 57, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+#root .ps-page .ps-values > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#root .ps-page .ps-values svg {
+  flex-shrink: 0;
+  color: #f5bf60;
+}
+
+#root .ps-page .ps-values span {
+  color: #ffffff !important;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+#root .ps-page .ps-values i {
+  width: 1px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+#root .ps-page .ps-disclaimer {
+  max-width: 700px;
+  margin: 0 auto !important;
+  padding: 0 10px;
+  color: #d9f2f3 !important;
+  font-size: 12px !important;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =========================================
+   BOTTOM DECORATIVE WAVE
+========================================= */
+
+#root .ps-page .ps-bottom-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 75px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+#root .ps-page .ps-bottom-wave svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================
+   EMPTY SEARCH RESULTS
+========================================= */
+
+#root .ps-page .ps-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 280px;
+  padding: 40px 20px !important;
+  background: #ffffff;
+  color: #007581;
+  border-radius: 12px;
+  text-align: center;
+}
+
+#root .ps-page .ps-empty h2 {
+  margin: 0 !important;
+  color: #032e39 !important;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+#root .ps-page .ps-empty p {
+  margin: 0 !important;
+  color: #526b73 !important;
+  font-size: 14px;
+}
+
+#root .ps-page .ps-empty button {
+  padding: 12px 22px !important;
+  background: #007581 !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =========================================
+   LOADING STATE
+========================================= */
+
+#root .ps-page .ps-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 65vh;
+}
+
+#root .ps-page .ps-loading p {
+  color: #ffffff !important;
+}
+
+#root .ps-page .ps-spinner {
+  width: 45px;
+  height: 45px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #f5bf60;
+  border-radius: 50%;
+  animation: psSpin 0.8s linear infinite;
+}
+
+@keyframes psSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1500px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 128px) !important;
+  }
+
+  #root .ps-page .ps-card {
+    min-height: 490px;
+    padding: 20px 17px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 175px !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 23px !important;
+  }
+
+}
+
+/* =========================================
+   STANDARD DESKTOP
+========================================= */
+
+@media (max-width: 1399px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 64px) !important;
+  }
+
+  #root .ps-page .ps-card {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 19px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 130px !important;
+  }
+
+}
+
+/* =========================================
+   LAPTOP - THREE COLUMNS
+========================================= */
+
+@media (max-width: 1199px) {
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+  }
+
+  #root .ps-page .ps-card,
+  #root .ps-page .ps-card:first-child,
+  #root .ps-page .ps-card:last-child {
+    min-height: 420px;
+    padding: 16px !important;
+    border-radius: 12px !important;
+  }
+
+  #root .ps-page .ps-card.ps-card-featured {
+    transform: none !important;
+    margin: 0 !important;
+    padding: 16px !important;
+  }
+
+  #root .ps-page .ps-card-title {
+    min-height: 65px;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 23px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 180px !important;
+  }
+
+  #root .ps-page .ps-filters {
+    margin-bottom: 25px !important;
+  }
+
+  #root .ps-page .ps-view-all {
+    margin-top: 35px !important;
+  }
+
+}
+
+/* =========================================
+   TABLET - TWO COLUMNS
+========================================= */
+
+@media (max-width: 900px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 48px) !important;
+  }
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 190px !important;
+  }
+
+  #root .ps-page .ps-watermark {
+    width: 160px;
+    height: 160px;
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 767px) {
+
+  #root .ps-page {
+    padding: 24px 0 65px !important;
+  }
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 28px) !important;
+    max-width: 600px !important;
+  }
+
+  /* Mobile heading */
+
+  #root .ps-page .ps-heading {
+    margin-bottom: 20px !important;
+    padding: 8px 5px !important;
+  }
+
+  #root .ps-page .ps-eyebrow {
+    gap: 6px;
+    margin-bottom: 13px;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  #root .ps-page .ps-eyebrow span {
+    width: 15px;
+  }
+
+  #root .ps-page .ps-eyebrow svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  #root .ps-page .ps-heading h1 {
+    font-size: clamp(35px, 9vw, 48px) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.8px;
+    margin-bottom: 12px !important;
+  }
+
+  #root .ps-page .ps-heading p {
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+  }
+
+  #root .ps-page .ps-heading-divider {
+    width: 70px;
+    margin-top: 15px;
+  }
+
+  #root .ps-page .ps-watermark {
+    display: none;
+  }
+
+  /* Mobile search */
+
+  #root .ps-page .ps-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 15px !important;
+  }
+
+  #root .ps-page .ps-count {
+    justify-content: center;
+    font-size: 12px;
+  }
+
+  #root .ps-page .ps-count strong {
+    font-size: 21px;
+  }
+
+  #root .ps-page .ps-search {
+    width: 100% !important;
+    max-width: none;
+    min-height: 44px;
+  }
+
+  #root .ps-page .ps-search input {
+    font-size: 16px !important;
+  }
+
+  /* Horizontal scrolling category filters */
+
+  #root .ps-page .ps-filters {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 7px;
+    margin-bottom: 18px !important;
+    padding-bottom: 8px !important;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  #root .ps-page .ps-filter {
+    min-height: 36px;
+    padding: 8px 12px !important;
+    font-size: 11px !important;
+  }
+
+  /* Two-column mobile cards */
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  #root .ps-page .ps-card,
+  #root .ps-page .ps-card:first-child,
+  #root .ps-page .ps-card:last-child {
+    min-height: 0 !important;
+    padding: 10px !important;
+    border-radius: 9px !important;
+  }
+
+  #root .ps-page .ps-card.ps-card-featured {
+    transform: none !important;
+    margin: 0 !important;
+    padding: 10px !important;
+    border-top: 4px solid #f5bf60 !important;
+    border-radius: 9px !important;
+  }
+
+  #root .ps-page .ps-card.ps-card-featured::before {
+    width: 25px;
+    height: 25px;
+  }
+
+  #root .ps-page .ps-card:hover {
+    transform: none !important;
+  }
+
+  /* Mobile card heading */
+
+  #root .ps-page .ps-card-title {
+    min-height: 70px;
+    margin-bottom: 10px !important;
+    padding: 0 !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 16px !important;
+    line-height: 1.35 !important;
+  }
+
+  /* Mobile card images */
+
+  #root .ps-page .ps-image {
+    height: 110px !important;
+    border-radius: 5px;
+  }
+
+  #root .ps-page .ps-image-fallback svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* Mobile legal icon */
+
+  #root .ps-page .ps-card-icon {
+    width: 42px;
+    height: 42px;
+    margin: -19px auto 12px !important;
+  }
+
+  #root .ps-page .ps-card-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  /* Mobile content */
+
+  #root .ps-page .ps-card-content {
+    padding: 0 1px !important;
+  }
+
+  #root .ps-page .ps-card-label {
+    margin-bottom: 8px;
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+  #root .ps-page .ps-card-content p {
+    margin-bottom: 12px !important;
+    font-size: 11px !important;
+    line-height: 1.65 !important;
+    -webkit-line-clamp: 5;
+  }
+
+  #root .ps-page .ps-card-divider {
+    margin-bottom: 10px;
+  }
+
+  #root .ps-page .ps-card-category {
+    gap: 5px;
+    margin-bottom: 12px;
+  }
+
+  #root .ps-page .ps-card-category span {
+    font-size: 10px;
+  }
+
+  #root .ps-page .ps-card-category strong {
+    font-size: 11px;
+  }
+
+  #root .ps-page .ps-card-footer {
+    padding-top: 10px !important;
+  }
+
+  /* Mobile View Details button */
+
+  #root .ps-page .ps-details-button {
+    min-height: 44px;
+    gap: 5px;
+    padding: 10px 5px !important;
+    font-size: 11px !important;
+  }
+
+  #root .ps-page .ps-details-button svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* Mobile View All button */
+
+  #root .ps-page .ps-view-all {
+    gap: 8px;
+    margin: 25px 0 20px !important;
+  }
+
+  #root .ps-page .ps-view-all > span {
+    display: none;
+  }
+
+  #root .ps-page .ps-view-all button {
+    width: 100%;
+    min-height: 46px;
+    gap: 8px;
+    padding: 12px 15px !important;
+    font-size: 12px !important;
+  }
+
+  /* Mobile professional values */
+
+  #root .ps-page .ps-values {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 15px !important;
+    padding: 17px 8px !important;
+  }
+
+  #root .ps-page .ps-values > div {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  #root .ps-page .ps-values i {
+    display: none;
+  }
+
+  #root .ps-page .ps-values svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  #root .ps-page .ps-values span {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  #root .ps-page .ps-disclaimer {
+    font-size: 10px !important;
+    line-height: 1.7;
+  }
+
+  #root .ps-page .ps-bottom-wave {
+    height: 45px;
+  }
+
+  #root .ps-page .ps-empty {
+    min-height: 220px;
+    padding: 25px 15px !important;
+  }
+
+  #root .ps-page .ps-empty h2 {
+    font-size: 22px;
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 380px) {
+
+  #root .ps-page .ps-container {
+    width: calc(100% - 20px) !important;
+  }
+
+  #root .ps-page .ps-card-grid {
+    gap: 8px !important;
+  }
+
+  #root .ps-page .ps-card,
+  #root .ps-page .ps-card.ps-card-featured {
+    padding: 8px !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 15px !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 100px !important;
+  }
+
+  #root .ps-page .ps-details-button {
+    font-size: 10px !important;
+  }
+
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 340px) {
+
+  #root .ps-page .ps-card-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #root .ps-page .ps-image {
+    height: 180px !important;
+  }
+
+  #root .ps-page .ps-card-title {
+    min-height: 0;
+    padding: 8px 0 !important;
+  }
+
+  #root .ps-page .ps-card-title h2 {
+    font-size: 21px !important;
+  }
+
+  #root .ps-page .ps-card-content p {
+    font-size: 13px !important;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+#root .ps-page a:focus-visible,
+#root .ps-page button:focus-visible {
+  outline: 3px solid #f5bf60 !important;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #root .ps-page *,
+  #root .ps-page *::before,
+  #root .ps-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
+
+/* =========================================
+   END - PARTY SERVICES DESIGN
+========================================= */

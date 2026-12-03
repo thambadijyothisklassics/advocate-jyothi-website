@@ -1,0 +1,2044 @@
+
+/* ===================================================
+   ADVOCATE JYOTHI
+   PREMIUM MASONRY GALLERY
+   DARK TEAL + AQUA + GOLD + IVORY
+=================================================== */
+
+#root .ag-page {
+  --ag-dark: #032e39;
+  --ag-teal: #007581;
+  --ag-aqua: #48bac4;
+  --ag-gold: #f5bf60;
+  --ag-white: #ffffff;
+  --ag-ivory: #faf9f6;
+
+  position: relative;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #faf9f6 !important;
+  color: #032e39;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#root .ag-page,
+#root .ag-page *,
+#root .ag-page *::before,
+#root .ag-page *::after {
+  box-sizing: border-box;
+}
+
+/* Full width alignment */
+
+#root :is(
+  main,
+  .container,
+  .page-container,
+  .page-content,
+  .public-content
+):has(> .ag-page) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+#root .ag-page .ag-hero {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 290px;
+  margin: 0 !important;
+  padding: 35px 25px 85px !important;
+
+  background:
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(72, 186, 196, 0.25),
+      transparent 40%
+    ),
+    linear-gradient(
+      115deg,
+      #043943 0%,
+      #032e39 40%,
+      #075b68 100%
+    ) !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+#root .ag-page .ag-hero-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Background legal icons */
+
+#root .ag-page .ag-hero-scale {
+  position: absolute;
+  top: 10px;
+  left: 5%;
+  width: 260px;
+  height: 260px;
+  color: #c3c9a3;
+  opacity: 0.22;
+  pointer-events: none;
+  transform: rotate(-8deg);
+}
+
+#root .ag-page .ag-hero-court {
+  position: absolute;
+  right: -20px;
+  bottom: 15px;
+  width: 380px;
+  height: 290px;
+  color: #65d0db;
+  opacity: 0.17;
+  pointer-events: none;
+}
+
+#root .ag-page .ag-hero-scale svg,
+#root .ag-page .ag-hero-court svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Gallery eyebrow */
+
+#root .ag-page .ag-eyebrow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+#root .ag-page .ag-eyebrow > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 6px;
+}
+
+#root .ag-page .ag-eyebrow svg {
+  color: #f5bf60;
+}
+
+#root .ag-page .ag-eyebrow > span {
+  width: 75px;
+  height: 2px;
+  margin-bottom: 9px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f5bf60
+  );
+}
+
+#root .ag-page .ag-eyebrow > span:last-child {
+  transform: rotate(180deg);
+}
+
+/* Main heading */
+
+#root .ag-page .ag-hero h1 {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(48px, 5.5vw, 84px) !important;
+  font-weight: 600 !important;
+  line-height: 1.1 !important;
+
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+
+  letter-spacing: -2px;
+  text-align: center !important;
+  text-transform: none !important;
+}
+
+#root .ag-page .ag-hero h1 em {
+  font-weight: 400;
+  font-style: italic;
+  color: #f5bf60 !important;
+  -webkit-text-fill-color: #f5bf60 !important;
+}
+
+#root .ag-page .ag-hero p {
+  max-width: 800px;
+  margin: 0 auto !important;
+
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+
+  font-family: Georgia, serif;
+  font-size: clamp(16px, 1.6vw, 21px) !important;
+  line-height: 1.65;
+  text-align: center;
+}
+
+#root .ag-page .ag-gold-divider {
+  width: 135px;
+  height: 2px;
+  margin: 22px auto 0;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f5bf60,
+    transparent
+  );
+}
+
+/* Hero curved waves */
+
+#root .ag-page .ag-hero-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 115px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#root .ag-page .ag-hero-wave svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ==========================================
+   MAIN GALLERY CONTAINER
+========================================== */
+
+#root .ag-page .ag-container {
+  position: relative;
+  width: calc(100% - 64px) !important;
+  max-width: 1700px !important;
+  margin: 0 auto !important;
+  padding: 15px 0 45px !important;
+  background: transparent !important;
+}
+
+/* ==========================================
+   CATEGORY FILTERS
+========================================== */
+
+#root .ag-page .ag-filters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  width: 100%;
+  margin: 0 auto 28px !important;
+  padding: 0 !important;
+}
+
+#root .ag-page .ag-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  min-width: 100px;
+  min-height: 40px;
+  padding: 10px 25px !important;
+
+  border: 1px solid #007581 !important;
+  border-radius: 50px !important;
+  background: transparent !important;
+  color: #032e39 !important;
+
+  font-family: Georgia, serif;
+  font-size: 15px !important;
+  font-weight: 600;
+
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+#root .ag-page .ag-filter:hover {
+  background: #e3f5f5 !important;
+}
+
+#root .ag-page .ag-filter.active,
+#root .ag-page .ag-filter[aria-pressed="true"] {
+  background: linear-gradient(
+    135deg,
+    #007581,
+    #032e39
+  ) !important;
+
+  border-color: #007581 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(0, 70, 80, 0.12);
+}
+
+/* ==========================================
+   PREMIUM MASONRY GRID
+========================================== */
+
+#root .ag-page .ag-masonry {
+  display: grid !important;
+
+  grid-template-columns:
+    1.15fr 1fr 0.95fr 1fr !important;
+
+  grid-auto-rows: clamp(90px, 7vw, 130px);
+  grid-auto-flow: dense;
+
+  gap: 12px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Base photograph card */
+
+#root .ag-page .ag-photo {
+  position: relative;
+  grid-row: span 2;
+  min-width: 0;
+  min-height: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #dce9e9;
+  border: 1px solid rgba(3, 46, 57, 0.06);
+  border-radius: 17px !important;
+
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(3, 46, 57, 0.07);
+}
+
+/* First column - two photographs */
+
+#root .ag-page .ag-photo-0 {
+  grid-column: 1;
+  grid-row: span 3;
+}
+
+#root .ag-page .ag-photo-1 {
+  grid-column: 1;
+  grid-row: span 2;
+}
+
+/* Tall portrait photograph */
+
+#root .ag-page .ag-photo-2 {
+  grid-column: 2;
+  grid-row: span 5;
+}
+
+/* Third column */
+
+#root .ag-page .ag-photo-3 {
+  grid-column: 3;
+  grid-row: span 2;
+}
+
+#root .ag-page .ag-photo-4 {
+  grid-column: 3;
+  grid-row: span 3;
+}
+
+/* Fourth column */
+
+#root .ag-page .ag-photo-5 {
+  grid-column: 4;
+  grid-row: span 2;
+}
+
+#root .ag-page .ag-photo-6 {
+  grid-column: 4;
+  grid-row: span 3;
+}
+
+/* Avoid tall empty columns with incomplete groups */
+
+#root .ag-page .ag-photo:nth-child(7n + 1):nth-last-child(-n + 6),
+#root .ag-page .ag-photo:nth-child(7n + 1):nth-last-child(-n + 6) ~ .ag-photo {
+  grid-column: auto;
+  grid-row: span 2;
+}
+
+/* Image button */
+
+#root .ag-page .ag-photo-button {
+  position: relative;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+
+  cursor: zoom-in;
+  overflow: hidden;
+  text-align: left;
+}
+
+#root .ag-page .ag-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  object-fit: cover !important;
+  object-position: center;
+  border-radius: 0 !important;
+
+  transition: transform 0.65s ease;
+}
+
+#root .ag-page .ag-photo:hover img {
+  transform: scale(1.06);
+}
+
+/* ==========================================
+   PHOTO HOVER EFFECT
+========================================== */
+
+#root .ag-page .ag-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  padding: 22px;
+
+  background: linear-gradient(
+    180deg,
+    transparent 25%,
+    rgba(3, 46, 57, 0.25) 50%,
+    rgba(3, 30, 39, 0.95) 100%
+  );
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+#root .ag-page .ag-photo:hover .ag-overlay,
+#root .ag-page .ag-photo-button:focus-visible .ag-overlay {
+  opacity: 1;
+}
+
+#root .ag-page .ag-expand {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  background: rgba(3, 46, 57, 0.65);
+  color: #ffffff;
+  backdrop-filter: blur(8px);
+}
+
+#root .ag-page .ag-caption {
+  transform: translateY(10px);
+  transition: transform 0.3s ease;
+}
+
+#root .ag-page .ag-photo:hover .ag-caption,
+#root .ag-page .ag-photo-button:focus-visible .ag-caption {
+  transform: translateY(0);
+}
+
+#root .ag-page .ag-caption span {
+  color: #f5bf60 !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+#root .ag-page .ag-caption h3 {
+  margin: 7px 0 0 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+
+  font-family: Georgia, serif;
+  font-size: 22px !important;
+  line-height: 1.3;
+}
+
+#root .ag-page .ag-caption p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  margin: 7px 0 0 !important;
+  color: #dceff0 !important;
+  font-size: 12px !important;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   VIDEO GALLERY
+========================================== */
+
+#root .ag-page .ag-video-section {
+  margin-top: 55px;
+}
+
+#root .ag-page .ag-section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+#root .ag-page .ag-section-heading svg {
+  color: #007581;
+  margin-bottom: 10px;
+}
+
+#root .ag-page .ag-section-heading span {
+  color: #007581;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+#root .ag-page .ag-section-heading h2 {
+  margin: 8px 0 15px !important;
+  color: #032e39 !important;
+  font-family: Georgia, serif;
+  font-size: 40px !important;
+}
+
+#root .ag-page .ag-section-heading > div {
+  width: 80px;
+  height: 2px;
+  background: #f5bf60;
+}
+
+#root .ag-page .listing-gallery-grid {
+  display: grid !important;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+}
+
+#root .ag-page .listing-gallery-tile {
+  margin: 0 !important;
+  background: #ffffff;
+  border: 1px solid #dce9e9;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+#root .ag-page .professional-gallery-image video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #032e39;
+}
+
+#root .ag-page .professional-gallery-caption {
+  padding: 18px;
+}
+
+/* Admin custom gallery content */
+
+#root .ag-page .ag-custom-fields {
+  display: grid;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+#root .ag-page .ag-field {
+  min-width: 0;
+}
+
+/* ==========================================
+   PROFESSIONAL VALUES
+========================================== */
+
+#root .ag-page .ag-values {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+
+  max-width: 950px;
+  margin: 40px auto 0;
+  padding: 24px 30px;
+
+  background: #ffffff;
+  border: 1px solid #dce9e9;
+  border-radius: 14px;
+}
+
+#root .ag-page .ag-values > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#root .ag-page .ag-values svg {
+  color: #007581;
+  flex-shrink: 0;
+}
+
+#root .ag-page .ag-values span {
+  color: #032e39;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#root .ag-page .ag-values i {
+  width: 1px;
+  height: 28px;
+  background: #f5bf60;
+}
+
+/* ==========================================
+   FULLSCREEN LIGHTBOX
+========================================== */
+
+#root .ag-page .ag-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 55px 80px;
+
+  background: rgba(1, 19, 25, 0.96);
+  backdrop-filter: blur(12px);
+}
+
+#root .ag-page .ag-lightbox-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 100%;
+  max-width: 1200px;
+  max-height: 88vh;
+}
+
+#root .ag-page .ag-lightbox-content img {
+  display: block;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 70vh !important;
+  object-fit: contain !important;
+  border-radius: 10px;
+}
+
+#root .ag-page .ag-lightbox-caption {
+  width: 100%;
+  padding: 18px 10px 0;
+  text-align: center;
+  overflow-y: auto;
+}
+
+#root .ag-page .ag-lightbox-caption span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #f5bf60;
+  font-size: 12px;
+}
+
+#root .ag-page .ag-lightbox-caption h3 {
+  margin: 10px 0 5px !important;
+  color: #ffffff !important;
+  font-family: Georgia, serif;
+  font-size: 25px !important;
+}
+
+#root .ag-page .ag-lightbox-caption p {
+  margin: 0;
+  color: #dceff0 !important;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#root .ag-page .ag-lightbox-close,
+#root .ag-page .ag-lightbox-prev,
+#root .ag-page .ag-lightbox-next {
+  position: absolute;
+
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+  padding: 0 !important;
+
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 50% !important;
+  color: #ffffff !important;
+
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+#root .ag-page .ag-lightbox-close {
+  top: 20px;
+  right: 25px;
+}
+
+#root .ag-page .ag-lightbox-prev {
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+}
+
+#root .ag-page .ag-lightbox-next {
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+#root .ag-page .ag-lightbox-close:hover,
+#root .ag-page .ag-lightbox-prev:hover,
+#root .ag-page .ag-lightbox-next:hover {
+  background: #007581 !important;
+}
+
+/* ==========================================
+   EMPTY AND LOADING STATES
+========================================== */
+
+#root .ag-page .ag-empty,
+#root .ag-page .ag-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 300px;
+  gap: 15px;
+  padding: 35px 20px;
+
+  color: #007581;
+  text-align: center;
+}
+
+#root .ag-page .ag-empty h2 {
+  margin: 0;
+  color: #032e39;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+#root .ag-page .ag-empty p {
+  margin: 0;
+  color: #526b73;
+}
+
+#root .ag-page .ag-spinner {
+  width: 44px;
+  height: 44px;
+
+  border: 3px solid #dce9e9;
+  border-top-color: #007581;
+  border-radius: 50%;
+
+  animation: agSpin 0.8s linear infinite;
+}
+
+@keyframes agSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1200px) {
+
+  #root .ag-page .ag-container {
+    width: calc(100% - 40px) !important;
+  }
+
+  #root .ag-page .ag-hero {
+    min-height: 270px;
+  }
+
+  #root .ag-page .ag-hero-scale {
+    width: 200px;
+    height: 200px;
+  }
+
+  #root .ag-page .ag-hero-court {
+    width: 280px;
+    height: 230px;
+  }
+
+  #root .ag-page .ag-filter {
+    padding: 10px 19px !important;
+    font-size: 14px !important;
+  }
+
+  #root .ag-page .ag-masonry {
+    gap: 10px !important;
+    grid-auto-rows: 90px;
+  }
+
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+
+  #root .ag-page .ag-masonry {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr)) !important;
+
+    grid-auto-rows: 100px;
+    gap: 12px !important;
+  }
+
+  #root .ag-page .ag-photo:nth-child(n) {
+    grid-column: auto;
+    grid-row: span 2;
+  }
+
+  #root .ag-page .ag-photo:nth-child(3n + 2) {
+    grid-row: span 3;
+  }
+
+  #root .ag-page .ag-hero h1 {
+    font-size: 58px !important;
+  }
+
+  #root .ag-page .ag-filters {
+    gap: 10px;
+  }
+
+  #root .ag-page .listing-gallery-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr)) !important;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 767px) {
+
+  #root .ag-page .ag-hero {
+    min-height: 235px;
+    padding: 25px 16px 65px !important;
+  }
+
+  #root .ag-page .ag-hero-content {
+    max-width: 500px;
+  }
+
+  #root .ag-page .ag-eyebrow {
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  #root .ag-page .ag-eyebrow > div {
+    gap: 5px;
+    font-size: 11px;
+    letter-spacing: 4px;
+  }
+
+  #root .ag-page .ag-eyebrow svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  #root .ag-page .ag-eyebrow > span {
+    width: 35px;
+    margin-bottom: 6px;
+  }
+
+  #root .ag-page .ag-hero h1 {
+    margin-bottom: 10px !important;
+    font-size: clamp(38px, 9vw, 54px) !important;
+    letter-spacing: -1px;
+  }
+
+  #root .ag-page .ag-hero p {
+    max-width: 340px;
+    font-size: 14px !important;
+    line-height: 1.7;
+  }
+
+  #root .ag-page .ag-gold-divider {
+    width: 90px;
+    margin-top: 15px;
+  }
+
+  #root .ag-page .ag-hero-scale {
+    left: -35px;
+    top: 15px;
+    width: 145px;
+    height: 145px;
+    opacity: 0.12;
+  }
+
+  #root .ag-page .ag-hero-court {
+    right: -50px;
+    bottom: 20px;
+    width: 180px;
+    height: 170px;
+    opacity: 0.13;
+  }
+
+  #root .ag-page .ag-hero-wave {
+    height: 65px;
+  }
+
+  /* Mobile container */
+
+  #root .ag-page .ag-container {
+    width: calc(100% - 24px) !important;
+    padding: 8px 0 30px !important;
+  }
+
+  /* Scrollable filter buttons */
+
+  #root .ag-page .ag-filters {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+
+    gap: 8px;
+    margin-bottom: 15px !important;
+    padding: 4px 0 9px !important;
+
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #48bac4 transparent;
+  }
+
+  #root .ag-page .ag-filter {
+    min-width: 65px;
+    min-height: 38px;
+    padding: 9px 16px !important;
+    font-size: 12px !important;
+  }
+
+  /* Two-column mobile masonry */
+
+  #root .ag-page .ag-masonry {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr)) !important;
+
+    grid-auto-rows: 75px;
+    grid-auto-flow: dense;
+    gap: 9px !important;
+  }
+
+  #root .ag-page .ag-photo:nth-child(n) {
+    grid-column: auto;
+    grid-row: span 2;
+    border-radius: 10px !important;
+  }
+
+  #root .ag-page .ag-photo:nth-child(5n + 2) {
+    grid-row: span 3;
+  }
+
+  #root .ag-page .ag-photo:nth-child(5n + 5) {
+    grid-column: span 2;
+    grid-row: span 3;
+  }
+
+  /* Mobile photo controls */
+
+  #root .ag-page .ag-overlay {
+    opacity: 1;
+    padding: 10px;
+    background: linear-gradient(
+      180deg,
+      transparent 55%,
+      rgba(3, 30, 39, 0.75) 100%
+    );
+  }
+
+  #root .ag-page .ag-caption {
+    transform: none;
+  }
+
+  #root .ag-page .ag-caption span,
+  #root .ag-page .ag-caption p {
+    display: none;
+  }
+
+  #root .ag-page .ag-caption h3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 13px !important;
+    line-height: 1.3;
+  }
+
+  #root .ag-page .ag-expand {
+    top: 8px;
+    right: 8px;
+    width: 29px;
+    height: 29px;
+  }
+
+  #root .ag-page .ag-expand svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* Mobile videos */
+
+  #root .ag-page .ag-video-section {
+    margin-top: 30px;
+  }
+
+  #root .ag-page .ag-section-heading h2 {
+    font-size: 30px !important;
+  }
+
+  #root .ag-page .listing-gallery-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 15px !important;
+  }
+
+  /* Mobile professional values */
+
+  #root .ag-page .ag-values {
+    display: grid;
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+    margin-top: 25px;
+    padding: 18px 8px;
+  }
+
+  #root .ag-page .ag-values > div {
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+  }
+
+  #root .ag-page .ag-values i {
+    display: none;
+  }
+
+  #root .ag-page .ag-values span {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  #root .ag-page .ag-values svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  /* Mobile fullscreen preview */
+
+  #root .ag-page .ag-lightbox {
+    padding: 60px 12px 80px;
+  }
+
+  #root .ag-page .ag-lightbox-content img {
+    max-height: 65vh !important;
+  }
+
+  #root .ag-page .ag-lightbox-close {
+    top: 15px;
+    right: 15px;
+  }
+
+  #root .ag-page .ag-lightbox-prev,
+  #root .ag-page .ag-lightbox-next {
+    top: auto;
+    bottom: 20px;
+    transform: none;
+  }
+
+  #root .ag-page .ag-lightbox-prev {
+    left: calc(50% - 60px);
+  }
+
+  #root .ag-page .ag-lightbox-next {
+    right: calc(50% - 60px);
+  }
+
+  #root .ag-page .ag-lightbox-caption h3 {
+    font-size: 19px !important;
+  }
+
+  #root .ag-page .ag-lightbox-caption p {
+    font-size: 12px;
+  }
+
+}
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+
+  #root .ag-page .ag-container {
+    width: calc(100% - 18px) !important;
+  }
+
+  #root .ag-page .ag-masonry {
+    grid-auto-rows: 65px;
+    gap: 7px !important;
+  }
+
+  #root .ag-page .ag-hero h1 {
+    font-size: 36px !important;
+  }
+
+}
+
+/* Accessibility */
+
+#root .ag-page button:focus-visible,
+#root .ag-page a:focus-visible {
+  outline: 3px solid #f5bf60 !important;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #root .ag-page *,
+  #root .ag-page *::before,
+  #root .ag-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
+
+/* =====================================================
+   ADVOCATE JYOTHI - EXACT MOBILE HERO
+   Existing lux-adv HeroSection
+   Desktop Design Unchanged
+===================================================== */
+
+@media screen and (max-width: 767px) {
+
+  /* ================================================
+     MAIN HERO SECTION
+  ================================================ */
+
+  #root .lux-adv-hero,
+  #root .lux-adv-hero * {
+    box-sizing: border-box;
+  }
+
+  #root .lux-adv-hero {
+    display: block !important;
+
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: #083743 !important;
+
+    border: none !important;
+    overflow: hidden !important;
+  }
+
+  #root .lux-adv-main {
+    position: relative !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 40px 0 25px !important;
+
+    background: linear-gradient(
+      110deg,
+      #082632 0%,
+      #083743 55%,
+      #07515f 100%
+    ) !important;
+
+    overflow: hidden !important;
+  }
+
+  /* Remove unnecessary background decorations */
+
+  #root .lux-adv-main::before,
+  #root .lux-adv-main::after,
+  #root .lux-adv-glow,
+  #root .lux-adv-wave {
+    display: none !important;
+  }
+
+  /* ================================================
+     CONTAINER
+  ================================================ */
+
+  #root .lux-adv-container {
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  #root .lux-adv-grid {
+    display: grid !important;
+
+    grid-template-columns:
+      minmax(0, 1fr) !important;
+
+    align-items: center !important;
+
+    gap: 34px !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* ================================================
+     CONTENT ALIGNMENT
+  ================================================ */
+
+  #root .lux-adv-content {
+    display: flex !important;
+
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 15px !important;
+
+    text-align: center !important;
+
+    order: 1 !important;
+  }
+
+  /* ================================================
+     ADVOCATE BRAND
+  ================================================ */
+
+  #root .lux-adv-brand {
+    display: flex !important;
+
+    flex-direction: column !important;
+    align-items: center !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    text-align: center !important;
+  }
+
+  /* Gold scale icon */
+
+  #root .lux-adv-brand-icon {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 20px !important;
+
+    margin: 0 0 10px !important;
+    padding: 0 !important;
+  }
+
+  #root .lux-adv-brand-icon svg {
+    display: block !important;
+
+    width: 44px !important;
+    height: 44px !important;
+
+    color: #f5bf60 !important;
+    stroke: #f5bf60 !important;
+
+    stroke-width: 1.7 !important;
+  }
+
+  #root .lux-adv-brand-icon span {
+    display: block !important;
+
+    width: 48px !important;
+    height: 1px !important;
+
+    background: linear-gradient(
+      90deg,
+      transparent,
+      #e4bd70
+    ) !important;
+  }
+
+  #root .lux-adv-brand-icon span:last-child {
+    transform: rotate(180deg);
+  }
+
+  /* ADVOCATE small label */
+
+  #root .lux-adv-brand-label {
+    display: block !important;
+
+    margin: 0 0 4px !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+
+    font-family:
+      Georgia,
+      "Times New Roman",
+      serif !important;
+
+    font-size: 14px !important;
+    font-weight: 600 !important;
+
+    line-height: 1.5 !important;
+    letter-spacing: 4px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+  }
+
+  /* Main Advocate heading */
+
+  #root .lux-adv-name {
+    display: block !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+
+    font-family:
+      Georgia,
+      "Times New Roman",
+      serif !important;
+
+    font-size: clamp(38px, 9.2vw, 46px) !important;
+    font-weight: 700 !important;
+
+    line-height: 1.2 !important;
+    letter-spacing: -0.5px !important;
+
+    text-align: center !important;
+    text-transform: none !important;
+
+    background: none !important;
+    text-shadow: none !important;
+    overflow-wrap: anywhere;
+  }
+
+  /* ================================================
+     GOLD DIVIDER
+  ================================================ */
+
+  #root .lux-adv-gold-line {
+    display: block !important;
+
+    width: 88px !important;
+    height: 4px !important;
+
+    margin: 22px auto 16px !important;
+    padding: 0 !important;
+
+    background: linear-gradient(
+      90deg,
+      #d49b32,
+      #ffe1a0
+    ) !important;
+
+    border-radius: 10px !important;
+  }
+
+  /* ================================================
+     PROFESSIONAL LEGAL PROFILE
+  ================================================ */
+
+  #root .lux-adv-eyebrow {
+    display: block !important;
+
+    margin: 0 0 14px !important;
+    padding: 0 !important;
+
+    color: #f5bf60 !important;
+    -webkit-text-fill-color: #f5bf60 !important;
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+
+    line-height: 1.5 !important;
+    letter-spacing: 1.3px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+  }
+
+  /* ================================================
+     JYOTHI MAIN TITLE
+  ================================================ */
+
+  #root .lux-adv-title {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+
+    font-family:
+      Georgia,
+      "Times New Roman",
+      serif !important;
+
+    font-size: clamp(38px, 9vw, 46px) !important;
+    font-weight: 700 !important;
+
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    background: none !important;
+    text-shadow: none !important;
+
+    overflow-wrap: anywhere;
+  }
+
+  #root .lux-adv-title span {
+    display: block !important;
+
+    margin-top: 4px !important;
+
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+
+    font-size: inherit !important;
+    font-family: inherit !important;
+    font-weight: inherit !important;
+
+    line-height: inherit !important;
+
+    text-align: center !important;
+  }
+
+  /* ================================================
+     DESCRIPTION
+  ================================================ */
+
+  #root .lux-adv-description {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 480px !important;
+
+    margin: 20px auto 0 !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: clamp(14px, 3.7vw, 18px) !important;
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+  }
+
+  /* ================================================
+     CONTACT AND PROFILE BUTTONS
+  ================================================ */
+
+  #root .lux-adv-actions {
+    display: flex !important;
+
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 12px !important;
+
+    width: 100% !important;
+    max-width: 460px !important;
+
+    margin: 26px auto 0 !important;
+    padding: 0 !important;
+  }
+
+  #root .lux-adv-button {
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 12px !important;
+
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 58px !important;
+
+    margin: 0 !important;
+    padding: 15px 21px !important;
+
+    font-family: Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+
+    line-height: 1.4 !important;
+
+    border-radius: 50px !important;
+
+    text-decoration: none !important;
+    text-align: center !important;
+
+    white-space: nowrap !important;
+
+    box-shadow: none !important;
+    transform: none !important;
+  }
+
+  /* Gold contact button */
+
+  #root .lux-adv-primary {
+    background: linear-gradient(
+      180deg,
+      #ffe3a1 0%,
+      #e8ba60 55%,
+      #ce952d 100%
+    ) !important;
+
+    color: #061e2b !important;
+    -webkit-text-fill-color: #061e2b !important;
+
+    border: 1px solid #ffe3a1 !important;
+  }
+
+  /* Gold outline profile button */
+
+  #root .lux-adv-outline {
+    background: transparent !important;
+
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+
+    border: 2px solid #f5bf60 !important;
+  }
+
+  #root .lux-adv-button svg {
+    width: 18px !important;
+    height: 18px !important;
+
+    flex-shrink: 0 !important;
+
+    stroke: currentColor !important;
+  }
+
+  #root .lux-adv-button::before,
+  #root .lux-adv-button::after {
+    display: none !important;
+  }
+
+  #root .lux-adv-button:hover {
+    transform: none !important;
+  }
+
+  /* ================================================
+     PROFESSIONAL PRINCIPLES
+  ================================================ */
+
+  #root .lux-adv-values {
+    display: flex !important;
+
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 24px !important;
+
+    width: 100% !important;
+
+    margin: 23px auto 0 !important;
+    padding: 0 !important;
+  }
+
+  #root .lux-adv-values span {
+    display: inline-block !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: 13px !important;
+    font-weight: 400 !important;
+
+    line-height: 1.5 !important;
+    letter-spacing: 0 !important;
+  }
+
+  #root .lux-adv-values i {
+    display: none !important;
+  }
+
+  /* ================================================
+     ADVOCATE IMAGE SECTION
+  ================================================ */
+
+  #root .lux-adv-image-section {
+    display: block !important;
+
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 auto !important;
+    padding: 0 14px !important;
+
+    order: 2 !important;
+  }
+
+  #root .lux-adv-image-section::before,
+  #root .lux-adv-image-section::after {
+    display: none !important;
+  }
+
+  /* Rounded gold image frame */
+
+  #root .lux-adv-image-frame {
+    position: relative !important;
+
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 540px !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    aspect-ratio: 1.05 !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    background: #032e39 !important;
+
+    border: 2px solid #f5d58a !important;
+    border-radius: 45px !important;
+
+    box-shadow: none !important;
+
+    overflow: hidden !important;
+    transform: none !important;
+  }
+
+  #root .lux-adv-image-frame::before,
+  #root .lux-adv-image-frame::after {
+    display: none !important;
+  }
+
+  /* Existing advocate portrait */
+
+  #root .lux-adv-portrait {
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    object-fit: cover !important;
+    object-position: right center !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* ================================================
+     PROFESSIONAL QUALIFICATION CARDS
+  ================================================ */
+
+  #root .lux-adv-info-section {
+    display: block !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+    padding: 24px 0 30px !important;
+
+    background: #eaf5f7 !important;
+  }
+
+  #root .lux-adv-info-grid {
+    display: grid !important;
+
+    grid-template-columns:
+      minmax(0, 1fr) !important;
+
+    gap: 12px !important;
+
+    width: calc(100% - 28px) !important;
+    max-width: 540px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  #root .lux-adv-info-card {
+    display: flex !important;
+
+    flex-direction: row !important;
+    align-items: center !important;
+
+    gap: 15px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    height: auto !important;
+    min-height: 105px !important;
+
+    margin: 0 !important;
+    padding: 17px !important;
+
+    background: #ffffff !important;
+
+    border: 1px solid #d6e5e7 !important;
+    border-radius: 12px !important;
+
+    box-shadow:
+      0 5px 15px rgba(3, 46, 57, 0.05) !important;
+
+    text-align: left !important;
+  }
+
+  #root .lux-adv-info-icon {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 55px !important;
+    height: 55px !important;
+
+    flex-shrink: 0 !important;
+
+    margin: 0 !important;
+
+    background: linear-gradient(
+      135deg,
+      #007581,
+      #032e39
+    ) !important;
+
+    color: #f5bf60 !important;
+
+    border-radius: 10px !important;
+  }
+
+  #root .lux-adv-info-icon svg {
+    width: 28px !important;
+    height: 28px !important;
+
+    color: #f5bf60 !important;
+    stroke: #f5bf60 !important;
+  }
+
+  #root .lux-adv-info-content {
+    flex: 1;
+    min-width: 0;
+
+    text-align: left !important;
+  }
+
+  #root .lux-adv-info-number {
+    display: block !important;
+
+    margin-bottom: 4px !important;
+
+    color: #c99a3c !important;
+
+    font-size: 10px !important;
+    font-weight: 600 !important;
+
+    letter-spacing: 1px !important;
+  }
+
+  #root .lux-adv-info-content h3 {
+    margin: 0 0 5px !important;
+
+    color: #032e39 !important;
+    -webkit-text-fill-color: #032e39 !important;
+
+    font-family: Georgia, serif !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+
+    line-height: 1.3 !important;
+
+    text-align: left !important;
+  }
+
+  #root .lux-adv-info-content p {
+    margin: 0 !important;
+
+    color: #526b73 !important;
+
+    font-family: Arial, sans-serif !important;
+    font-size: 12px !important;
+
+    line-height: 1.6 !important;
+
+    text-align: left !important;
+  }
+
+  #root .lux-adv-info-line {
+    width: 30px !important;
+    height: 2px !important;
+
+    margin-top: 9px !important;
+
+    background: #c99a3c !important;
+  }
+
+}
+
+/* =====================================================
+   MOBILE DEVICES - 390PX AND BELOW
+===================================================== */
+
+@media screen and (max-width: 390px) {
+
+  #root .lux-adv-main {
+    padding-top: 30px !important;
+  }
+
+  #root .lux-adv-content {
+    padding: 0 12px !important;
+  }
+
+  #root .lux-adv-brand-icon svg {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  #root .lux-adv-name,
+  #root .lux-adv-title {
+    font-size: 38px !important;
+  }
+
+  #root .lux-adv-brand-label {
+    font-size: 12px !important;
+  }
+
+  #root .lux-adv-eyebrow {
+    font-size: 11px !important;
+    letter-spacing: 1px !important;
+  }
+
+  #root .lux-adv-description {
+    font-size: 14px !important;
+  }
+
+  #root .lux-adv-actions {
+    gap: 9px !important;
+  }
+
+  #root .lux-adv-button {
+    min-height: 49px !important;
+
+    padding: 12px 13px !important;
+
+    font-size: 12px !important;
+    gap: 7px !important;
+  }
+
+  #root .lux-adv-button svg {
+    width: 15px !important;
+    height: 15px !important;
+  }
+
+  #root .lux-adv-values {
+    gap: 16px !important;
+  }
+
+  #root .lux-adv-values span {
+    font-size: 11px !important;
+  }
+
+  #root .lux-adv-image-frame {
+    border-radius: 34px !important;
+  }
+
+  #root .lux-adv-grid {
+    gap: 28px !important;
+  }
+
+}
+
+/* =====================================================
+   EXTRA SMALL MOBILE - 340PX AND BELOW
+===================================================== */
+
+@media screen and (max-width: 340px) {
+
+  #root .lux-adv-name,
+  #root .lux-adv-title {
+    font-size: 34px !important;
+  }
+
+  #root .lux-adv-actions {
+    flex-wrap: wrap !important;
+  }
+
+  #root .lux-adv-button {
+    flex: 1 1 130px !important;
+
+    white-space: normal !important;
+  }
+
+  #root .lux-adv-values {
+    gap: 10px !important;
+  }
+
+  #root .lux-adv-image-section {
+    padding: 0 10px !important;
+  }
+
+  #root .lux-adv-image-frame {
+    border-radius: 28px !important;
+  }
+
+  #root .lux-adv-info-content h3 {
+    font-size: 16px !important;
+  }
+
+}
+
+/* =====================================================
+   MOBILE ACCESSIBILITY
+===================================================== */
+
+@media screen and (max-width: 767px) {
+
+  #root .lux-adv-button:focus-visible {
+    outline: 3px solid #ffffff !important;
+    outline-offset: 4px !important;
+  }
+
+}
+
+@media screen and (max-width: 767px)
+  and (prefers-reduced-motion: reduce) {
+
+  #root .lux-adv-hero * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}

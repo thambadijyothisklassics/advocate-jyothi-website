@@ -1,0 +1,1 @@
+{"scripts":{"dev":"vite --port 5026","typecheck":"tsc --noEmit","build":"vite build","preview":"vite preview --port 5026"},"dependencies":{"@vitejs/plugin-react":"latest","lucide-react":"^1.85.0","react":"latest","react-dom":"latest","react-router-dom":"latest","vite":"latest"},"devDependencies":{"@types/react":"^19.3.3","@types/react-dom":"^19.3.0","typescript":"^7.0.2"}}
